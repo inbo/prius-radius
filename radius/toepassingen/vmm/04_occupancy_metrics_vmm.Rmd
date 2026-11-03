@@ -1,0 +1,210 @@
+
+De analyse volgt de oorspronkelijke RadIUS-berekening en de toepassing voor AWV: buffers van **100 m** rond GBIF-waarnemingen worden per soort samengevoegd en geknipt op de beheerzones. We berekenen de metrics voor de **volledige VMM-waterloopzone** en voor de **11 bekkens** uit de reeds voorbereide kaartlaag.
+
+De percentages worden als fracties (0 tot 1) bewaard, conform de bestaande RadIUS-tabellen.
+
+```{r setup, message=FALSE, warning=FALSE}
+library(sf)
+library(dplyr)
+library(tidyr)
+library(readr)
+library(here)
+
+crs_analyse <- 31370
+buffer_soort <- 100 
+
+vmm_dir <- here("radius", "toepassingen", "vmm")
+input_dir <- file.path(vmm_dir, "data", "input")
+spatial_dir <- file.path(vmm_dir, "data", "spatial")
+output_dir <- file.path(vmm_dir, "data", "output")
+dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
+
+species_list_vmm <- read_csv(
+  file.path(input_dir, "radius_species_list_vmm.csv"),
+  col_types = cols(col_code = col_character(), gbif_code = col_character())
+)
+
+occ_flanders <- read_csv(
+  file.path(input_dir, "gbif_occ_flanders.csv"),
+  col_types = cols(speciesKey = col_character()),
+  show_col_types = FALSE
+)
+
+waterlopen_diss <- st_read(
+  file.path(spatial_dir, "Wtzmetbuffer", "wtz22092026_cat1_met_buffer_diss.shp"),
+  quiet = TRUE
+) %>% st_transform(crs_analyse)
+
+waterlopen_bekken <- st_read(
+  file.path(spatial_dir, "waterlopen_per_bekken.gpkg"),
+  quiet = TRUE
+) %>% st_transform(crs_analyse)
+```
+
+## 1. Soorten en beheerzones voorbereiden
+
+De vier vermeldingen van *Trachemys scripta* delen dezelfde COL-code (`C8JV7`). Voor de berekeningen nemen we deze op als één soort: lettersierschildpad. De oorspronkelijke VMM-soortenlijst blijft ongewijzigd.
+
+```{r soorten-en-gebieden}
+species_lookup <- species_list_vmm %>%
+  filter(!is.na(col_code), col_code != "") %>%
+  mutate(
+    species = if_else(col_code == "C8JV7", "Trachemys scripta", species),
+    soort = if_else(col_code == "C8JV7", "lettersierschildpad", soort)
+  ) %>%
+  distinct(col_code, .keep_all = TRUE) %>%
+  select(col_code, species, soort, groep, EU_lijst)
+
+stopifnot(!anyDuplicated(species_lookup$col_code))
+
+# Eén polygoon voor de volledige aangeleverde VMM-zone
+vmm_totaal <- st_sf(
+  niveau = "totaal",
+  gebiedscode = "VMM",
+  gebied = "VMM totaal",
+  geometry = st_union(st_geometry(st_make_valid(waterlopen_diss)))
+)
+
+# Eén polygoon per bekken
+bekkens <- st_sf(
+  niveau = "bekken",
+  gebiedscode = as.character(waterlopen_bekken$BEKNR),
+  gebied = waterlopen_bekken$BEKNAAM,
+  geometry = st_geometry(st_make_valid(waterlopen_bekken))
+)
+
+# Volledige VMM-zone en bekkens combineren
+gebieden <- bind_rows(vmm_totaal, bekkens) %>%
+  mutate(gebied_m2 = as.numeric(st_area(.)))
+```
+
+```{r waarnemingen-voorbereiden}
+occ_sf <- occ_flanders %>%
+  st_as_sf(
+    coords = c("decimalLongitude", "decimalLatitude"),
+    crs = 4326
+  ) %>%
+  st_transform(31370)
+```
+
+## 2. Ruimtelijke overlap berekenen
+
+Voor iedere soort nemen we de **unie van de 100 m buffers** rond alle Vlaamse waarnemingen. De oppervlakte daarvan vormt de noemer van `in`. Daarna berekenen we de overlap met de volledige VMM-zone en ieder bekken.
+
+```{r overlap-berekenen, warning=FALSE}
+overlap_resultaten <- list()
+soortbuffer_oppervlakte <- tibble(col_code = character(), soortbuffer_m2 = numeric())
+
+for (code in species_lookup$col_code) {
+  occ_soort <- occ_sf %>% filter(speciesKey == code)
+
+  if (nrow(occ_soort) == 0) next
+
+  message(code, " (", nrow(occ_soort), " waarnemingen)")
+
+  soortbuffer <- st_union(st_buffer(st_geometry(occ_soort), dist = buffer_soort))
+  buffer_m2 <- as.numeric(st_area(soortbuffer))
+
+  soortbuffer_oppervlakte <- bind_rows(
+    soortbuffer_oppervlakte,
+    tibble(col_code = code, soortbuffer_m2 = buffer_m2)
+  )
+
+  overlap <- suppressWarnings(
+    st_intersection(gebieden, st_sf(geometry = soortbuffer))
+  )
+
+  if (nrow(overlap) == 0) next
+
+  overlap_resultaten[[code]] <- overlap %>%
+    mutate(overlap_m2 = as.numeric(st_area(.))) %>%
+    st_drop_geometry() %>%
+    group_by(niveau, gebiedscode, gebied) %>%
+    summarise(overlap_m2 = sum(overlap_m2), .groups = "drop") %>%
+    mutate(col_code = code)
+}
+
+overlap_tabel <- if (length(overlap_resultaten) > 0) {
+  bind_rows(overlap_resultaten)
+} else {
+  tibble(niveau = character(), gebiedscode = character(),
+         gebied = character(), overlap_m2 = numeric(), col_code = character())
+}
+```
+
+## 3. Metrics berekenen
+
+* `of = overlap_m2 / gebied_m2`: aandeel van de **VMM-zone** of van het **bekken** dat overlapt met de soortbuffer.
+* `in = overlap_m2 / soortbuffer_m2`: aandeel van de **volledige Vlaamse soortbuffer** dat in de VMM-zone of in het bekken ligt.
+
+Voor soorten zonder positieve waarnemingen in de gebruikte GBIF-download is `of = 0` (geen gedetecteerde overlap), terwijl `in = NA` (geen soortbuffer om als noemer te gebruiken). Deze nulwaarden betekenen **geen bewezen afwezigheid**.
+
+```{r metrics-berekenen}
+vmm_metrics <- crossing(
+  col_code = species_lookup$col_code,
+  gebiedscode = gebieden$gebiedscode
+) %>%
+  left_join(species_lookup, by = "col_code") %>%
+  left_join(
+    gebieden %>% st_drop_geometry() %>% select(niveau, gebiedscode, gebied, gebied_m2),
+    by = "gebiedscode"
+  ) %>%
+  left_join(overlap_tabel %>% select(col_code, gebiedscode, overlap_m2),
+            by = c("col_code", "gebiedscode")) %>%
+  left_join(soortbuffer_oppervlakte, by = "col_code") %>%
+  left_join(n_occ, by = c("col_code" = "speciesKey")) %>%
+  mutate(
+    overlap_m2 = replace_na(overlap_m2, 0),
+    n_waarnemingen_vlaanderen = replace_na(n_waarnemingen_vlaanderen, 0L),
+    `of` = overlap_m2 / gebied_m2,
+    `in` = if_else(!is.na(soortbuffer_m2) & soortbuffer_m2 > 0,
+                   overlap_m2 / soortbuffer_m2, NA_real_)
+  ) %>%
+  select(niveau, gebiedscode, gebied, groep, species, soort, EU_lijst,
+         col_code, n_waarnemingen_vlaanderen,
+         gebied_m2, soortbuffer_m2, overlap_m2, `in`, `of`) %>%
+  arrange(niveau, gebied, desc(`of`))
+
+# Overzicht van soorten met de grootste berekende overlap in de totale VMM-zone
+vmm_metrics %>%
+  filter(niveau == "totaal") %>%
+  select(soort, n_waarnemingen_vlaanderen, overlap_m2, `in`, `of`) %>%
+  arrange(desc(`of`)) %>%
+  head(15)
+```
+
+## 5. Controles en output
+
+De 11 bekkens vormen samen ongeveer 98,91% van de oorspronkelijke VMM-zone. De som van hun overlappen kan dus iets kleiner zijn dan de overlap met de volledige VMM-zone.
+
+```{r controle-en-opslaan}
+controle <- vmm_metrics %>%
+  filter(niveau == "bekken") %>%
+  group_by(col_code) %>%
+  summarise(som_bekkens_m2 = sum(overlap_m2), .groups = "drop") %>%
+  left_join(
+    vmm_metrics %>%
+      filter(niveau == "totaal") %>%
+      select(col_code, vmm_totaal_m2 = overlap_m2),
+    by = "col_code"
+  )
+
+# Bekkenoverlap mag niet groter zijn dan de overlap met de volledige VMM-zone
+stopifnot(all(controle$som_bekkens_m2 <= controle$vmm_totaal_m2 + 1))
+stopifnot(all(vmm_metrics$`of` >= -1e-8 & vmm_metrics$`of` <= 1 + 1e-8))
+
+# Volledige tabel met beide metrics als aparte kolommen
+write_csv(vmm_metrics, file.path(output_dir, "vmm_occupancy_metrics.csv"))
+
+# Lange tabel: dezelfde 'type' (in/of) en 'overlap' structuur als bij RadIUS
+vmm_metrics_long <- vmm_metrics %>%
+  select(niveau, gebiedscode, gebied, groep, species, soort, EU_lijst, col_code,
+         `in`, `of`) %>%
+  pivot_longer(cols = c(`in`, `of`), names_to = "type", values_to = "overlap")
+
+write_csv(vmm_metrics_long, file.path(output_dir, "vmm_occupancy_metrics_long.csv"))
+```
+
+### Interpretatie
+
+De resultaten zijn een **ruimtelijke screening** van potentieel voorkomen op basis van 100 m buffers rond bekende waarnemingen. `of` drukt niet de werkelijk bezette oppervlakte van waterlopen uit. Bij de smalle, 5 m gebufferde VMM-waterloopzone kan een waarneming buiten de zone via de soortbuffer toch bijdragen aan de berekende overlap. De vergelijking tussen bekkens is indicatief en gevoelig voor verschillen in waarnemingsinspanning.

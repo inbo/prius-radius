@@ -1,0 +1,781 @@
+niveau,gebiedscode,gebied,groep,species,soort,EU_lijst,col_code,n_waarnemingen_vlaanderen,gebied_m2,soortbuffer_m2,overlap_m2,in,of
+bekken,2,Bekken van de Brugse Polders,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,2094039.2046207516,1037923299.9788871,894454.4908938719,8.617732070491783e-4,0.42714314465562514
+bekken,2,Bekken van de Brugse Polders,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,2094039.2046207516,1472631736.399884,741292.465408332,5.03379390166177e-4,0.35400123539835365
+bekken,2,Bekken van de Brugse Polders,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,2094039.2046207516,176545240.468579,313611.75889591855,0.0017763818388054152,0.14976403412309386
+bekken,2,Bekken van de Brugse Polders,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,2094039.2046207516,2328532944.8984375,276177.8568236999,1.1860594776156187e-4,0.13188762474660454
+bekken,2,Bekken van de Brugse Polders,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,2094039.2046207516,278702451.7464905,202091.8392206177,7.251168332183949e-4,0.09650814501212658
+bekken,2,Bekken van de Brugse Polders,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,2094039.2046207516,383676344.4829382,166131.6560541083,4.3299947584205585e-4,0.07933550417180282
+bekken,2,Bekken van de Brugse Polders,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,2094039.2046207516,19810858.289480627,128446.26933956877,0.006483629707642323,0.0613389993158373
+bekken,2,Bekken van de Brugse Polders,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,2094039.2046207516,71782838.16605812,83239.43879150602,0.001159600831036311,0.039750659208207806
+bekken,2,Bekken van de Brugse Polders,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,2094039.2046207516,129958115.56599966,62834.981170598636,4.835017874561876e-4,0.030006592537496733
+bekken,2,Bekken van de Brugse Polders,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,2094039.2046207516,141226127.14470387,58787.03694253471,4.162617649516086e-4,0.02807351305210236
+bekken,2,Bekken van de Brugse Polders,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,2094039.2046207516,34992049.30216562,47995.91073066132,0.0013716233169484848,0.022920254131227592
+bekken,2,Bekken van de Brugse Polders,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,2094039.2046207516,51520192.4332632,45154.66864334248,8.76446040100368e-4,0.021563430399824043
+bekken,2,Bekken van de Brugse Polders,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,2094039.2046207516,28868273.252929255,40799.37273101163,0.0014132945318047982,0.019483576353767813
+bekken,2,Bekken van de Brugse Polders,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,2094039.2046207516,39209740.97053523,35100.562363096135,8.952000572886466e-4,0.01676213238302439
+bekken,2,Bekken van de Brugse Polders,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,2094039.2046207516,4433453.726939113,21552.127723557227,0.004861250178974342,0.010292131912334709
+bekken,2,Bekken van de Brugse Polders,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,2094039.2046207516,26637430.160433047,14080.971028429962,5.286159717218399e-4,0.006724311081358262
+bekken,2,Bekken van de Brugse Polders,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,2094039.2046207516,7037028.752155317,13299.227430646606,0.0018898924388469052,0.00635099257038753
+bekken,2,Bekken van de Brugse Polders,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,2094039.2046207516,33626762.237314865,13091.425669739016,3.8931567592944625e-4,0.0062517576752389335
+bekken,2,Bekken van de Brugse Polders,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,2094039.2046207516,14395428.990548536,8863.737001319903,6.1573274454964e-4,0.004232841955280012
+bekken,2,Bekken van de Brugse Polders,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,2094039.2046207516,1899988.6146363558,8544.94108760438,0.004497364364070056,0.00408060224887334
+bekken,2,Bekken van de Brugse Polders,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,2094039.2046207516,1279867.3407452486,6747.971093464468,0.005272398848411289,0.0032224664555344767
+bekken,2,Bekken van de Brugse Polders,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,2094039.2046207516,541391.9923279426,6226.4105206144595,0.011500743654965024,0.0029733973016718737
+bekken,2,Bekken van de Brugse Polders,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,2094039.2046207516,20748746.299556136,5411.796168450326,2.6082521277760756e-4,0.0025843814941518485
+bekken,2,Bekken van de Brugse Polders,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,2094039.2046207516,9491181.171781233,5001.161897961665,5.269272398709344e-4,0.0023882847498394467
+bekken,2,Bekken van de Brugse Polders,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,2094039.2046207516,4738254.999539563,2434.5743004490287,5.138124268714129e-4,0.0011626211653902397
+bekken,2,Bekken van de Brugse Polders,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,2094039.2046207516,1786703.5085355677,2001.5233736845548,0.0011202325199020063,9.558194370324828e-4
+bekken,2,Bekken van de Brugse Polders,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,2094039.2046207516,8268375.53807728,1629.4400218261262,1.9706894229976334e-4,7.781325288612406e-4
+bekken,2,Bekken van de Brugse Polders,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,2094039.2046207516,5851494.7458947385,799.243089044463,1.3658785041295506e-4,3.8167532264001366e-4
+bekken,2,Bekken van de Brugse Polders,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,2094039.2046207516,NA,0,NA,0
+bekken,2,Bekken van de Brugse Polders,planten,Egeria densa,Egeria,0,39C7S,30,2094039.2046207516,654113.4891197898,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,2094039.2046207516,444346.08823101554,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,2094039.2046207516,5464161.964376341,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,2094039.2046207516,NA,0,NA,0
+bekken,2,Bekken van de Brugse Polders,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,2094039.2046207516,2008024.13755169,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,2094039.2046207516,1014556.8259778942,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,2094039.2046207516,42099714.39773337,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,2094039.2046207516,1666057.3216922977,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,2094039.2046207516,2015874.509050872,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,2094039.2046207516,NA,0,NA,0
+bekken,2,Bekken van de Brugse Polders,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,2094039.2046207516,368447.0625781674,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,2094039.2046207516,3866271.40104125,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,2094039.2046207516,62803.147491538955,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Pistia stratiotes,Watersla,4,4J9VH,61,2094039.2046207516,1359617.7000355395,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,2094039.2046207516,373982.8919869927,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,2094039.2046207516,20118338.089914955,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,2094039.2046207516,299927.12181625055,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,2094039.2046207516,5497260.258456752,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,2094039.2046207516,881958.5734755462,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,2094039.2046207516,188409.44247457,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,2094039.2046207516,1671083.348814081,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,2094039.2046207516,8887011.756998466,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,2094039.2046207516,323404.1670326701,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,2094039.2046207516,2106639.2072923346,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,2094039.2046207516,96962.44629900387,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,2094039.2046207516,31401.57374575903,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,2094039.2046207516,5440108.806421547,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,2094039.2046207516,328528.28050427564,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,2094039.2046207516,15256730.61906798,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,2094039.2046207516,31401.57374576677,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,2094039.2046207516,3300182.9598823595,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,2094039.2046207516,880753.8224428622,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,2094039.2046207516,862905.6471453249,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,2094039.2046207516,5441806.13101355,0,0,0
+bekken,2,Bekken van de Brugse Polders,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,2094039.2046207516,317285.91307846585,0,0,0
+bekken,2,Bekken van de Brugse Polders,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,2094039.2046207516,13193134.972989114,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,2010973.7129623336,1472631736.399884,794649.255043429,5.396116594540421e-4,0.39515646073406085
+bekken,3,Bekken van de Gentse Kanalen,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,2010973.7129623336,1037923299.9788871,658807.9913361904,6.347366817467066e-4,0.32760646600681353
+bekken,3,Bekken van de Gentse Kanalen,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,2010973.7129623336,176545240.468579,600520.7051251216,0.0034015117231778365,0.298621857289474
+bekken,3,Bekken van de Gentse Kanalen,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,2010973.7129623336,2328532944.8984375,301552.78928178677,1.2950333811787208e-4,0.14995362064557977
+bekken,3,Bekken van de Gentse Kanalen,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,2010973.7129623336,278702451.7464905,176070.35073952528,6.317502757373659e-4,0.0875547748857238
+bekken,3,Bekken van de Gentse Kanalen,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,2010973.7129623336,71782838.16605812,150264.66699756624,0.0020933230119705346,0.07472234272829639
+bekken,3,Bekken van de Gentse Kanalen,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,2010973.7129623336,34992049.30216562,116089.30676185203,0.003317590969291055,0.05772790863130812
+bekken,3,Bekken van de Gentse Kanalen,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,2010973.7129623336,19810858.289480627,109852.20882659956,0.005545050457754776,0.05462637732085419
+bekken,3,Bekken van de Gentse Kanalen,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,2010973.7129623336,383676344.4829382,95524.96110870103,2.489727669748192e-4,0.04750184474961869
+bekken,3,Bekken van de Gentse Kanalen,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,2010973.7129623336,26637430.160433047,74112.63835277312,0.002782274337516959,0.036854105986099124
+bekken,3,Bekken van de Gentse Kanalen,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,2010973.7129623336,141226127.14470387,65716.55754209137,4.653286107234005e-4,0.03267897393113376
+bekken,3,Bekken van de Gentse Kanalen,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,2010973.7129623336,129958115.56599966,57066.96158583855,4.391181061474911e-4,0.028377776008704815
+bekken,3,Bekken van de Gentse Kanalen,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,2010973.7129623336,28868273.252929255,35280.0194442457,0.0012221035576024917,0.01754374968545723
+bekken,3,Bekken van de Gentse Kanalen,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,2010973.7129623336,39209740.97053523,26897.04784237439,6.859787179565046e-4,0.013375136466976873
+bekken,3,Bekken van de Gentse Kanalen,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,2010973.7129623336,51520192.4332632,19609.112009655837,3.806102245261709e-4,0.009751053374422267
+bekken,3,Bekken van de Gentse Kanalen,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,2010973.7129623336,8887011.756998466,15062.94577832079,0.001694939332836914,0.007490374280493107
+bekken,3,Bekken van de Gentse Kanalen,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,2010973.7129623336,1279867.3407452486,12413.450034096213,0.009699013045264548,0.0061728554451416255
+bekken,3,Bekken van de Gentse Kanalen,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,2010973.7129623336,4738254.999539563,11533.660923462765,0.0024341579177531688,0.005735361357097359
+bekken,3,Bekken van de Gentse Kanalen,planten,Pistia stratiotes,Watersla,4,4J9VH,61,2010973.7129623336,1359617.7000355395,10713.018365406373,0.007879434318283987,0.005327279166481592
+bekken,3,Bekken van de Gentse Kanalen,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,2010973.7129623336,20748746.299556136,9469.21743482975,4.563754020662115e-4,0.004708772359277037
+bekken,3,Bekken van de Gentse Kanalen,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,2010973.7129623336,33626762.237314865,7669.967589197506,2.2809117140294626e-4,0.003814056613350255
+bekken,3,Bekken van de Gentse Kanalen,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,2010973.7129623336,3866271.40104125,6858.962180849921,0.001774050879874261,0.003410766703034667
+bekken,3,Bekken van de Gentse Kanalen,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,2010973.7129623336,14395428.990548536,6837.593689433532,4.74983669741473e-4,0.003400140760348966
+bekken,3,Bekken van de Gentse Kanalen,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,2010973.7129623336,15256730.61906798,5113.850343437778,3.3518651348844346e-4,0.002542972247958749
+bekken,3,Bekken van de Gentse Kanalen,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,2010973.7129623336,4433453.726939113,5024.205074056052,0.0011332485650018948,0.0024983942065831257
+bekken,3,Bekken van de Gentse Kanalen,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,2010973.7129623336,3300182.9598823595,4915.996048026105,0.001489613184416098,0.0024445849373060323
+bekken,3,Bekken van de Gentse Kanalen,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,2010973.7129623336,881958.5734755462,4165.937770013814,0.0047235073112301025,0.0020716023004980193
+bekken,3,Bekken van de Gentse Kanalen,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,2010973.7129623336,1899988.6146363558,3486.861228809983,0.0018352011174958241,0.001733916861436017
+bekken,3,Bekken van de Gentse Kanalen,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,2010973.7129623336,5851494.7458947385,3321.4942200535006,5.676317529608614e-4,0.0016516845539271917
+bekken,3,Bekken van de Gentse Kanalen,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,2010973.7129623336,7037028.752155317,2781.0002188029393,3.9519523320849986e-4,0.001382912268259485
+bekken,3,Bekken van de Gentse Kanalen,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,2010973.7129623336,5464161.964376341,1952.3174356714007,3.5729494264620157e-4,9.708319025192392e-4
+bekken,3,Bekken van de Gentse Kanalen,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,2010973.7129623336,NA,0,NA,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,2010973.7129623336,1786703.5085355677,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Egeria densa,Egeria,0,39C7S,30,2010973.7129623336,654113.4891197898,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,2010973.7129623336,8268375.53807728,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,2010973.7129623336,444346.08823101554,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,2010973.7129623336,NA,0,NA,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,2010973.7129623336,2008024.13755169,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,2010973.7129623336,1014556.8259778942,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,2010973.7129623336,42099714.39773337,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,2010973.7129623336,1666057.3216922977,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,2010973.7129623336,2015874.509050872,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,2010973.7129623336,NA,0,NA,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,2010973.7129623336,368447.0625781674,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,2010973.7129623336,62803.147491538955,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,2010973.7129623336,9491181.171781233,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,2010973.7129623336,373982.8919869927,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,2010973.7129623336,20118338.089914955,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,2010973.7129623336,299927.12181625055,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,2010973.7129623336,5497260.258456752,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,2010973.7129623336,188409.44247457,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,2010973.7129623336,1671083.348814081,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,2010973.7129623336,323404.1670326701,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,2010973.7129623336,2106639.2072923346,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,2010973.7129623336,96962.44629900387,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,2010973.7129623336,541391.9923279426,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,2010973.7129623336,31401.57374575903,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,2010973.7129623336,5440108.806421547,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,2010973.7129623336,328528.28050427564,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,2010973.7129623336,31401.57374576677,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,2010973.7129623336,880753.8224428622,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,2010973.7129623336,862905.6471453249,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,2010973.7129623336,5441806.13101355,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,2010973.7129623336,317285.91307846585,0,0,0
+bekken,3,Bekken van de Gentse Kanalen,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,2010973.7129623336,13193134.972989114,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,3553852.6361217946,1472631736.399884,1569940.7203750112,0.0010660782879859812,0.441757405587936
+bekken,4,Benedenscheldebekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,3553852.6361217946,1037923299.9788871,1504825.6463985073,0.0014498428221325387,0.42343501559498403
+bekken,4,Benedenscheldebekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,3553852.6361217946,2328532944.8984375,724850.0390962375,3.112904374766546e-4,0.20396176018351822
+bekken,4,Benedenscheldebekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,3553852.6361217946,278702451.7464905,622246.1621749832,0.002232654066283501,0.17509059206631045
+bekken,4,Benedenscheldebekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,3553852.6361217946,383676344.4829382,606808.4296823379,0.0015815633108684454,0.17074664928834205
+bekken,4,Benedenscheldebekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,3553852.6361217946,71782838.16605812,416513.99280937045,0.005802417450335858,0.11720069329152005
+bekken,4,Benedenscheldebekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,3553852.6361217946,39209740.97053523,272094.4721373028,0.006939461098245265,0.07656323995308674
+bekken,4,Benedenscheldebekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,3553852.6361217946,141226127.14470387,202852.6771475755,0.0014363679104485215,0.05707965352467235
+bekken,4,Benedenscheldebekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,3553852.6361217946,26637430.160433047,176653.5208214975,0.006631777906409934,0.049707609996534306
+bekken,4,Benedenscheldebekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,3553852.6361217946,3866271.40104125,139110.96640737125,0.035980652152331156,0.039143707027531276
+bekken,4,Benedenscheldebekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,3553852.6361217946,51520192.4332632,121736.09132234767,0.002362881145679702,0.034254681830362656
+bekken,4,Benedenscheldebekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,3553852.6361217946,20748746.299556136,120342.37762261622,0.0057999830874210755,0.03386251202411757
+bekken,4,Benedenscheldebekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,3553852.6361217946,15256730.61906798,115811.01451359915,0.007590814664372303,0.03258745546635271
+bekken,4,Benedenscheldebekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,3553852.6361217946,129958115.56599966,110920.40864810531,8.535089029647711e-4,0.03121131346885255
+bekken,4,Benedenscheldebekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,3553852.6361217946,42099714.39773337,91838.12957399763,0.002181443054609942,0.025841850796103252
+bekken,4,Benedenscheldebekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,3553852.6361217946,14395428.990548536,89790.40446048716,0.006237424707484574,0.02526565213983452
+bekken,4,Benedenscheldebekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,3553852.6361217946,28868273.252929255,86877.40422562811,0.003009442354395502,0.024445978244172398
+bekken,4,Benedenscheldebekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,3553852.6361217946,33626762.237314865,62029.30061673907,0.0018446408898655888,0.017454100371598315
+bekken,4,Benedenscheldebekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,3553852.6361217946,7037028.752155317,38052.953257991176,0.005407531303085302,0.010707521429340172
+bekken,4,Benedenscheldebekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,3553852.6361217946,176545240.468579,27967.6253179793,1.5841619543947375e-4,0.007869663765377585
+bekken,4,Benedenscheldebekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,3553852.6361217946,1899988.6146363558,22875.702505005185,0.012039915570432737,0.006436874245289109
+bekken,4,Benedenscheldebekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,3553852.6361217946,1666057.3216922977,20267.101321683178,0.01216470829532856,0.005702853606164159
+bekken,4,Benedenscheldebekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,3553852.6361217946,373982.8919869927,14991.843813319341,0.040086977598538825,0.0042184764953224
+bekken,4,Benedenscheldebekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,3553852.6361217946,2106639.2072923346,14596.915251386417,0.006929005783647142,0.004107349613493136
+bekken,4,Benedenscheldebekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,3553852.6361217946,20118338.089914955,14388.409508376113,7.151887717598714e-4,0.00404867927334143
+bekken,4,Benedenscheldebekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,3553852.6361217946,1786703.5085355677,12463.038252619615,0.006975437274892168,0.0035069091289671845
+bekken,4,Benedenscheldebekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,3553852.6361217946,3300182.9598823595,10522.938038235356,0.0031885923193211273,0.002960994479984601
+bekken,4,Benedenscheldebekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,3553852.6361217946,34992049.30216562,10338.993326964403,2.9546692843521264e-4,0.0029092352400540205
+bekken,4,Benedenscheldebekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,3553852.6361217946,13193134.972989114,6529.649320510154,4.9492780403434e-4,0.0018373438600526079
+bekken,4,Benedenscheldebekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,3553852.6361217946,4433453.726939113,4338.00123481397,9.784699473583895e-4,0.0012206474716261425
+bekken,4,Benedenscheldebekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,3553852.6361217946,1359617.7000355395,2436.7892601966023,0.0017922606186525126,6.85675380973532e-4
+bekken,4,Benedenscheldebekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,3553852.6361217946,5851494.7458947385,1434.6614638105384,2.4517862975388655e-4,4.0369188334610814e-4
+bekken,4,Benedenscheldebekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,3553852.6361217946,19810858.289480627,969.4801323826869,4.893680618055157e-5,2.727969422616942e-4
+bekken,4,Benedenscheldebekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,3553852.6361217946,NA,0,NA,0
+bekken,4,Benedenscheldebekken,planten,Egeria densa,Egeria,0,39C7S,30,3553852.6361217946,654113.4891197898,0,0,0
+bekken,4,Benedenscheldebekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,3553852.6361217946,8268375.53807728,0,0,0
+bekken,4,Benedenscheldebekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,3553852.6361217946,444346.08823101554,0,0,0
+bekken,4,Benedenscheldebekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,3553852.6361217946,5464161.964376341,0,0,0
+bekken,4,Benedenscheldebekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,3553852.6361217946,NA,0,NA,0
+bekken,4,Benedenscheldebekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,3553852.6361217946,2008024.13755169,0,0,0
+bekken,4,Benedenscheldebekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,3553852.6361217946,1014556.8259778942,0,0,0
+bekken,4,Benedenscheldebekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,3553852.6361217946,2015874.509050872,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,3553852.6361217946,NA,0,NA,0
+bekken,4,Benedenscheldebekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,3553852.6361217946,368447.0625781674,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,3553852.6361217946,62803.147491538955,0,0,0
+bekken,4,Benedenscheldebekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,3553852.6361217946,9491181.171781233,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,3553852.6361217946,299927.12181625055,0,0,0
+bekken,4,Benedenscheldebekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,3553852.6361217946,5497260.258456752,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,3553852.6361217946,881958.5734755462,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,3553852.6361217946,188409.44247457,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,3553852.6361217946,1671083.348814081,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,3553852.6361217946,8887011.756998466,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,3553852.6361217946,323404.1670326701,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,3553852.6361217946,4738254.999539563,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,3553852.6361217946,96962.44629900387,0,0,0
+bekken,4,Benedenscheldebekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,3553852.6361217946,541391.9923279426,0,0,0
+bekken,4,Benedenscheldebekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,3553852.6361217946,31401.57374575903,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,3553852.6361217946,5440108.806421547,0,0,0
+bekken,4,Benedenscheldebekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,3553852.6361217946,328528.28050427564,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,3553852.6361217946,31401.57374576677,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,3553852.6361217946,880753.8224428622,0,0,0
+bekken,4,Benedenscheldebekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,3553852.6361217946,862905.6471453249,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,3553852.6361217946,5441806.13101355,0,0,0
+bekken,4,Benedenscheldebekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,3553852.6361217946,317285.91307846585,0,0,0
+bekken,4,Benedenscheldebekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,3553852.6361217946,1279867.3407452486,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,405733.1058695006,176545240.468579,285679.6774275871,0.0016181669733454612,0.7041073880707006
+bekken,6,Bovenscheldebekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,405733.1058695006,129958115.56599966,168494.99709494621,0.0012965330896120564,0.41528530617154197
+bekken,6,Bovenscheldebekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,405733.1058695006,278702451.7464905,161911.6116039597,5.809479270431231e-4,0.3990594044747157
+bekken,6,Bovenscheldebekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,405733.1058695006,2328532944.8984375,99467.44331776968,4.2716785921235096e-5,0.24515486135795445
+bekken,6,Bovenscheldebekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,405733.1058695006,383676344.4829382,68996.63938961239,1.79830318917878e-4,0.1700542509139108
+bekken,6,Bovenscheldebekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,405733.1058695006,1037923299.9788871,53413.79149228065,5.146217595593737e-5,0.13164760459419
+bekken,6,Bovenscheldebekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,405733.1058695006,1472631736.399884,53216.78762548008,3.613720002773959e-5,0.1311620542066307
+bekken,6,Bovenscheldebekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,405733.1058695006,51520192.4332632,52026.78284932774,0.001009832851783711,0.12822907989682647
+bekken,6,Bovenscheldebekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,405733.1058695006,9491181.171781233,35613.15771084155,0.0037522366359126137,0.08777483817723297
+bekken,6,Bovenscheldebekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,405733.1058695006,141226127.14470387,33969.19593100631,2.4053053509143256e-4,0.08372300766093294
+bekken,6,Bovenscheldebekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,405733.1058695006,71782838.16605812,29381.211341255832,4.093069052701301e-4,0.07241511948671489
+bekken,6,Bovenscheldebekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,405733.1058695006,42099714.39773337,21004.89216377049,4.989319396642127e-4,0.05177022002864729
+bekken,6,Bovenscheldebekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,405733.1058695006,15256730.61906798,16727.767336892368,0.0010964188694520093,0.04122849995453085
+bekken,6,Bovenscheldebekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,405733.1058695006,19810858.289480627,15267.380843889077,7.706572133725225e-4,0.03762912274848889
+bekken,6,Bovenscheldebekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,405733.1058695006,28868273.252929255,8152.456736202235,2.8240195264796474e-4,0.020093151429512335
+bekken,6,Bovenscheldebekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,405733.1058695006,1666057.3216922977,5384.145949633501,0.0032316690905715988,0.013270166697625235
+bekken,6,Bovenscheldebekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,405733.1058695006,8887011.756998466,3515.1668284147454,3.9553979723798313e-4,0.008663741700055795
+bekken,6,Bovenscheldebekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,405733.1058695006,13193134.972989114,1805.843259490488,1.3687749448388655e-4,0.004450815655332096
+bekken,6,Bovenscheldebekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,405733.1058695006,NA,0,NA,0
+bekken,6,Bovenscheldebekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,405733.1058695006,1786703.5085355677,0,0,0
+bekken,6,Bovenscheldebekken,planten,Egeria densa,Egeria,0,39C7S,30,405733.1058695006,654113.4891197898,0,0,0
+bekken,6,Bovenscheldebekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,405733.1058695006,26637430.160433047,0,0,0
+bekken,6,Bovenscheldebekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,405733.1058695006,8268375.53807728,0,0,0
+bekken,6,Bovenscheldebekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,405733.1058695006,444346.08823101554,0,0,0
+bekken,6,Bovenscheldebekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,405733.1058695006,5464161.964376341,0,0,0
+bekken,6,Bovenscheldebekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,405733.1058695006,NA,0,NA,0
+bekken,6,Bovenscheldebekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,405733.1058695006,2008024.13755169,0,0,0
+bekken,6,Bovenscheldebekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,405733.1058695006,1014556.8259778942,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,405733.1058695006,33626762.237314865,0,0,0
+bekken,6,Bovenscheldebekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,405733.1058695006,2015874.509050872,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,405733.1058695006,NA,0,NA,0
+bekken,6,Bovenscheldebekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,405733.1058695006,368447.0625781674,0,0,0
+bekken,6,Bovenscheldebekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,405733.1058695006,20748746.299556136,0,0,0
+bekken,6,Bovenscheldebekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,405733.1058695006,3866271.40104125,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,405733.1058695006,7037028.752155317,0,0,0
+bekken,6,Bovenscheldebekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,405733.1058695006,4433453.726939113,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,405733.1058695006,62803.147491538955,0,0,0
+bekken,6,Bovenscheldebekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,405733.1058695006,1359617.7000355395,0,0,0
+bekken,6,Bovenscheldebekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,405733.1058695006,373982.8919869927,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,405733.1058695006,20118338.089914955,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,405733.1058695006,299927.12181625055,0,0,0
+bekken,6,Bovenscheldebekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,405733.1058695006,14395428.990548536,0,0,0
+bekken,6,Bovenscheldebekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,405733.1058695006,5497260.258456752,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,405733.1058695006,881958.5734755462,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,405733.1058695006,188409.44247457,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,405733.1058695006,1671083.348814081,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,405733.1058695006,323404.1670326701,0,0,0
+bekken,6,Bovenscheldebekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,405733.1058695006,2106639.2072923346,0,0,0
+bekken,6,Bovenscheldebekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,405733.1058695006,39209740.97053523,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,405733.1058695006,1899988.6146363558,0,0,0
+bekken,6,Bovenscheldebekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,405733.1058695006,34992049.30216562,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,405733.1058695006,4738254.999539563,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,405733.1058695006,96962.44629900387,0,0,0
+bekken,6,Bovenscheldebekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,405733.1058695006,5851494.7458947385,0,0,0
+bekken,6,Bovenscheldebekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,405733.1058695006,541391.9923279426,0,0,0
+bekken,6,Bovenscheldebekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,405733.1058695006,31401.57374575903,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,405733.1058695006,5440108.806421547,0,0,0
+bekken,6,Bovenscheldebekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,405733.1058695006,328528.28050427564,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,405733.1058695006,31401.57374576677,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,405733.1058695006,3300182.9598823595,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,405733.1058695006,880753.8224428622,0,0,0
+bekken,6,Bovenscheldebekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,405733.1058695006,862905.6471453249,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,405733.1058695006,5441806.13101355,0,0,0
+bekken,6,Bovenscheldebekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,405733.1058695006,317285.91307846585,0,0,0
+bekken,6,Bovenscheldebekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,405733.1058695006,1279867.3407452486,0,0,0
+bekken,9,Demerbekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,6628608.8992216615,1472631736.399884,3002714.942919989,0.0020390127882621025,0.4529932280772473
+bekken,9,Demerbekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,6628608.8992216615,1037923299.9788871,2473788.1626258725,0.002383401704804385,0.373198690741333
+bekken,9,Demerbekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,6628608.8992216615,42099714.39773337,1486869.682379467,0.03531780924526936,0.22431096855843416
+bekken,9,Demerbekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,6628608.8992216615,2328532944.8984375,878318.3856885236,3.771981786269435e-4,0.13250417984256949
+bekken,9,Demerbekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,6628608.8992216615,34992049.30216562,839582.2942006442,0.023993515982748785,0.1266604059713387
+bekken,9,Demerbekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,6628608.8992216615,278702451.7464905,749926.017253027,0.0026907765344495946,0.11313475099444834
+bekken,9,Demerbekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,6628608.8992216615,141226127.14470387,685511.8685409834,0.004854001751663066,0.10341715418169821
+bekken,9,Demerbekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,6628608.8992216615,71782838.16605812,664643.7478342751,0.00925908984396421,0.10026896411286512
+bekken,9,Demerbekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,6628608.8992216615,383676344.4829382,605098.8714351009,0.0015771075807411662,0.09128595164305926
+bekken,9,Demerbekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,6628608.8992216615,176545240.468579,469908.14786825824,0.0026616868663298294,0.07089091467192088
+bekken,9,Demerbekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,6628608.8992216615,51520192.4332632,292730.88763342006,0.005681867124479586,0.04416173771661092
+bekken,9,Demerbekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,6628608.8992216615,26637430.160433047,255971.7631321074,0.009609476649602825,0.03861621148928607
+bekken,9,Demerbekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,6628608.8992216615,8887011.756998466,246380.0992079823,0.027723615760264917,0.03716920140467369
+bekken,9,Demerbekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,6628608.8992216615,2106639.2072923346,191147.99207560136,0.09073598906444168,0.028836818551483127
+bekken,9,Demerbekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,6628608.8992216615,33626762.237314865,178947.1517629897,0.0053215694838564045,0.026996184943722034
+bekken,9,Demerbekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,6628608.8992216615,20748746.299556136,141009.0119798492,0.0067960256462755875,0.02127279103710684
+bekken,9,Demerbekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,6628608.8992216615,129958115.56599966,129253.84158236455,9.94580761804926e-4,0.0194993917347487
+bekken,9,Demerbekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,6628608.8992216615,28868273.252929255,98370.50509244285,0.0034075645685687564,0.014840294032733417
+bekken,9,Demerbekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,6628608.8992216615,15256730.61906798,80289.99648698341,0.005262595145164086,0.012112646515683124
+bekken,9,Demerbekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,6628608.8992216615,20118338.089914955,57007.655965684804,0.0028336165597227913,0.008600244309538116
+bekken,9,Demerbekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,6628608.8992216615,9491181.171781233,36384.22879585286,0.003833477428924112,0.0054889690052652125
+bekken,9,Demerbekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,6628608.8992216615,4738254.999539563,33380.062823997796,0.007044800844876749,0.005035756873198133
+bekken,9,Demerbekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,6628608.8992216615,1671083.348814081,23748.604865904665,0.014211502306427957,0.003582743412225339
+bekken,9,Demerbekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,6628608.8992216615,8268375.53807728,12696.9294753276,0.001535601451198736,0.0019154742221732962
+bekken,9,Demerbekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,6628608.8992216615,19810858.289480627,10716.987545796988,5.409653327078516e-4,0.0016167777747538234
+bekken,9,Demerbekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,6628608.8992216615,5497260.258456752,6886.094924481,0.001252641243224336,0.0010388446549153886
+bekken,9,Demerbekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,6628608.8992216615,1666057.3216922977,6414.798579933995,0.003850286839721795,9.677443152042395e-4
+bekken,9,Demerbekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,6628608.8992216615,1786703.5085355677,6367.126573496498,0.0035636167629822216,9.605524583361877e-4
+bekken,9,Demerbekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,6628608.8992216615,5441806.13101355,6337.120411654939,0.0011645252070886683,9.56025692268411e-4
+bekken,9,Demerbekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,6628608.8992216615,4433453.726939113,4557.00604057766,0.0010278681861249173,6.874754733399264e-4
+bekken,9,Demerbekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,6628608.8992216615,1359617.7000355395,3637.9172820833483,0.0026756913226330136,5.488206254724904e-4
+bekken,9,Demerbekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,6628608.8992216615,5440108.806421547,3415.0080911502446,6.277462846182676e-4,5.151922738345958e-4
+bekken,9,Demerbekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,6628608.8992216615,NA,0,NA,0
+bekken,9,Demerbekken,planten,Egeria densa,Egeria,0,39C7S,30,6628608.8992216615,654113.4891197898,0,0,0
+bekken,9,Demerbekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,6628608.8992216615,444346.08823101554,0,0,0
+bekken,9,Demerbekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,6628608.8992216615,5464161.964376341,0,0,0
+bekken,9,Demerbekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,6628608.8992216615,NA,0,NA,0
+bekken,9,Demerbekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,6628608.8992216615,2008024.13755169,0,0,0
+bekken,9,Demerbekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,6628608.8992216615,1014556.8259778942,0,0,0
+bekken,9,Demerbekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,6628608.8992216615,2015874.509050872,0,0,0
+bekken,9,Demerbekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,6628608.8992216615,NA,0,NA,0
+bekken,9,Demerbekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,6628608.8992216615,368447.0625781674,0,0,0
+bekken,9,Demerbekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,6628608.8992216615,3866271.40104125,0,0,0
+bekken,9,Demerbekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,6628608.8992216615,7037028.752155317,0,0,0
+bekken,9,Demerbekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,6628608.8992216615,62803.147491538955,0,0,0
+bekken,9,Demerbekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,6628608.8992216615,373982.8919869927,0,0,0
+bekken,9,Demerbekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,6628608.8992216615,299927.12181625055,0,0,0
+bekken,9,Demerbekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,6628608.8992216615,14395428.990548536,0,0,0
+bekken,9,Demerbekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,6628608.8992216615,881958.5734755462,0,0,0
+bekken,9,Demerbekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,6628608.8992216615,188409.44247457,0,0,0
+bekken,9,Demerbekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,6628608.8992216615,323404.1670326701,0,0,0
+bekken,9,Demerbekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,6628608.8992216615,39209740.97053523,0,0,0
+bekken,9,Demerbekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,6628608.8992216615,1899988.6146363558,0,0,0
+bekken,9,Demerbekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,6628608.8992216615,96962.44629900387,0,0,0
+bekken,9,Demerbekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,6628608.8992216615,5851494.7458947385,0,0,0
+bekken,9,Demerbekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,6628608.8992216615,541391.9923279426,0,0,0
+bekken,9,Demerbekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,6628608.8992216615,31401.57374575903,0,0,0
+bekken,9,Demerbekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,6628608.8992216615,328528.28050427564,0,0,0
+bekken,9,Demerbekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,6628608.8992216615,31401.57374576677,0,0,0
+bekken,9,Demerbekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,6628608.8992216615,3300182.9598823595,0,0,0
+bekken,9,Demerbekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,6628608.8992216615,880753.8224428622,0,0,0
+bekken,9,Demerbekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,6628608.8992216615,862905.6471453249,0,0,0
+bekken,9,Demerbekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,6628608.8992216615,317285.91307846585,0,0,0
+bekken,9,Demerbekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,6628608.8992216615,1279867.3407452486,0,0,0
+bekken,9,Demerbekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,6628608.8992216615,13193134.972989114,0,0,0
+bekken,7,Denderbekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,1256534.9846268052,278702451.7464905,408182.1947998766,0.0014645805669882004,0.32484745732814435
+bekken,7,Denderbekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,1256534.9846268052,1472631736.399884,384872.3890090163,2.613500575166924e-4,0.3062965963684048
+bekken,7,Denderbekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,1256534.9846268052,176545240.468579,341551.899018588,0.0019346423506635198,0.27182044526999777
+bekken,7,Denderbekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,1256534.9846268052,1037923299.9788871,317222.8201072575,3.056322370966239e-4,0.2524584066407619
+bekken,7,Denderbekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,1256534.9846268052,2328532944.8984375,267132.3349528498,1.1472130361655723e-4,0.2125944269129832
+bekken,7,Denderbekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,1256534.9846268052,383676344.4829382,135650.2683354169,3.535539010574815e-4,0.10795582295363265
+bekken,7,Denderbekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,1256534.9846268052,129958115.56599966,86171.56346379936,6.630718142418497e-4,0.06857872205555231
+bekken,7,Denderbekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,1256534.9846268052,141226127.14470387,40099.99548459774,2.8394176272716356e-4,0.03191315480683378
+bekken,7,Denderbekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,1256534.9846268052,71782838.16605812,34355.45514527368,4.7860263014117417e-4,0.027341423490470786
+bekken,7,Denderbekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,1256534.9846268052,8887011.756998466,30243.50040495913,0.0034031124557861153,0.024068968054989367
+bekken,7,Denderbekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,1256534.9846268052,15256730.61906798,16419.893353163992,0.0010762393177895062,0.013067597443807545
+bekken,7,Denderbekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,1256534.9846268052,20748746.299556136,14769.017767586382,7.118028990456318e-4,0.011753765671691844
+bekken,7,Denderbekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,1256534.9846268052,26637430.160433047,11391.739267762576,4.276590947081578e-4,0.009065994506429089
+bekken,7,Denderbekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,1256534.9846268052,28868273.252929255,11088.046835548303,3.8409110023313227e-4,0.00882430411505135
+bekken,7,Denderbekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,1256534.9846268052,42099714.39773337,10562.271770682293,2.508870172109995e-4,0.008405871623080452
+bekken,7,Denderbekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,1256534.9846268052,33626762.237314865,8700.726412869793,2.587441024344233e-4,0.006924380553919823
+bekken,7,Denderbekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,1256534.9846268052,51520192.4332632,8116.056691090431,1.5753156787221988e-4,0.006459077375789044
+bekken,7,Denderbekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,1256534.9846268052,39209740.97053523,4794.932898807774,1.222893286240019e-4,0.003815996337126964
+bekken,7,Denderbekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,1256534.9846268052,34992049.30216562,3795.635767916978,1.0847137688737968e-4,0.0030207163464249214
+bekken,7,Denderbekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,1256534.9846268052,5464161.964376341,2175.5592372751053,3.98150576695692e-4,0.0017313956745273217
+bekken,7,Denderbekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,1256534.9846268052,3300182.9598823595,1488.8809921387583,4.5115104533229635e-4,0.0011849100982898304
+bekken,7,Denderbekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,1256534.9846268052,8268375.53807728,714.6193173128268,8.642801890430386e-5,5.687221812809859e-4
+bekken,7,Denderbekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,1256534.9846268052,NA,0,NA,0
+bekken,7,Denderbekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,1256534.9846268052,1786703.5085355677,0,0,0
+bekken,7,Denderbekken,planten,Egeria densa,Egeria,0,39C7S,30,1256534.9846268052,654113.4891197898,0,0,0
+bekken,7,Denderbekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,1256534.9846268052,444346.08823101554,0,0,0
+bekken,7,Denderbekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,1256534.9846268052,NA,0,NA,0
+bekken,7,Denderbekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,1256534.9846268052,2008024.13755169,0,0,0
+bekken,7,Denderbekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,1256534.9846268052,1014556.8259778942,0,0,0
+bekken,7,Denderbekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,1256534.9846268052,1666057.3216922977,0,0,0
+bekken,7,Denderbekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,1256534.9846268052,2015874.509050872,0,0,0
+bekken,7,Denderbekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,1256534.9846268052,NA,0,NA,0
+bekken,7,Denderbekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,1256534.9846268052,368447.0625781674,0,0,0
+bekken,7,Denderbekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,1256534.9846268052,3866271.40104125,0,0,0
+bekken,7,Denderbekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,1256534.9846268052,7037028.752155317,0,0,0
+bekken,7,Denderbekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,1256534.9846268052,4433453.726939113,0,0,0
+bekken,7,Denderbekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,1256534.9846268052,62803.147491538955,0,0,0
+bekken,7,Denderbekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,1256534.9846268052,1359617.7000355395,0,0,0
+bekken,7,Denderbekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,1256534.9846268052,9491181.171781233,0,0,0
+bekken,7,Denderbekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,1256534.9846268052,373982.8919869927,0,0,0
+bekken,7,Denderbekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,1256534.9846268052,20118338.089914955,0,0,0
+bekken,7,Denderbekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,1256534.9846268052,299927.12181625055,0,0,0
+bekken,7,Denderbekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,1256534.9846268052,14395428.990548536,0,0,0
+bekken,7,Denderbekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,1256534.9846268052,5497260.258456752,0,0,0
+bekken,7,Denderbekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,1256534.9846268052,881958.5734755462,0,0,0
+bekken,7,Denderbekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,1256534.9846268052,188409.44247457,0,0,0
+bekken,7,Denderbekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,1256534.9846268052,1671083.348814081,0,0,0
+bekken,7,Denderbekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,1256534.9846268052,323404.1670326701,0,0,0
+bekken,7,Denderbekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,1256534.9846268052,2106639.2072923346,0,0,0
+bekken,7,Denderbekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,1256534.9846268052,1899988.6146363558,0,0,0
+bekken,7,Denderbekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,1256534.9846268052,4738254.999539563,0,0,0
+bekken,7,Denderbekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,1256534.9846268052,96962.44629900387,0,0,0
+bekken,7,Denderbekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,1256534.9846268052,5851494.7458947385,0,0,0
+bekken,7,Denderbekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,1256534.9846268052,541391.9923279426,0,0,0
+bekken,7,Denderbekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,1256534.9846268052,31401.57374575903,0,0,0
+bekken,7,Denderbekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,1256534.9846268052,5440108.806421547,0,0,0
+bekken,7,Denderbekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,1256534.9846268052,328528.28050427564,0,0,0
+bekken,7,Denderbekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,1256534.9846268052,31401.57374576677,0,0,0
+bekken,7,Denderbekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,1256534.9846268052,19810858.289480627,0,0,0
+bekken,7,Denderbekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,1256534.9846268052,880753.8224428622,0,0,0
+bekken,7,Denderbekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,1256534.9846268052,862905.6471453249,0,0,0
+bekken,7,Denderbekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,1256534.9846268052,5441806.13101355,0,0,0
+bekken,7,Denderbekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,1256534.9846268052,317285.91307846585,0,0,0
+bekken,7,Denderbekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,1256534.9846268052,1279867.3407452486,0,0,0
+bekken,7,Denderbekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,1256534.9846268052,13193134.972989114,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,3181862.9444531556,278702451.7464905,1727200.8150649893,0.006197293221647229,0.5428269052493181
+bekken,8,Dijle- en Zennebekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,3181862.9444531556,383676344.4829382,1444562.357572895,0.0037650545266731546,0.45399892540662584
+bekken,8,Dijle- en Zennebekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,3181862.9444531556,1472631736.399884,1308504.1867159053,8.885481375776823e-4,0.4112383875606524
+bekken,8,Dijle- en Zennebekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,3181862.9444531556,176545240.468579,1077261.85163692,0.006101902542247508,0.3385632475197832
+bekken,8,Dijle- en Zennebekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,3181862.9444531556,2328532944.8984375,1056356.6484897737,4.536575919203275e-4,0.3319931332464486
+bekken,8,Dijle- en Zennebekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,3181862.9444531556,1037923299.9788871,992564.2886558846,9.562983013061512e-4,0.3119443879209793
+bekken,8,Dijle- en Zennebekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,3181862.9444531556,141226127.14470387,390562.9758404783,0.0027655150200380247,0.12274663700437972
+bekken,8,Dijle- en Zennebekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,3181862.9444531556,129958115.56599966,254409.5149216904,0.0019576269924634886,0.07995615127458419
+bekken,8,Dijle- en Zennebekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,3181862.9444531556,71782838.16605812,220728.044624213,0.0030749417306904746,0.069370695242861255
+bekken,8,Dijle- en Zennebekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,3181862.9444531556,51520192.4332632,202665.45766365915,0.0039337092524679975,0.06369396205985542
+bekken,8,Dijle- en Zennebekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,3181862.9444531556,14395428.990548536,58486.68606364982,0.004062865101279707,0.018381271313275094
+bekken,8,Dijle- en Zennebekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,3181862.9444531556,33626762.237314865,51426.51637675865,0.0015293329763307333,0.01616239205601515
+bekken,8,Dijle- en Zennebekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,3181862.9444531556,8268375.53807728,49233.90126741081,0.005954482962303816,0.015473294144626426
+bekken,8,Dijle- en Zennebekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,3181862.9444531556,26637430.160433047,47617.93278363622,0.0017876323840866372,0.014965425480266869
+bekken,8,Dijle- en Zennebekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,3181862.9444531556,28868273.252929255,42996.912044344674,0.0014894175230928226,0.01351312510782398
+bekken,8,Dijle- en Zennebekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,3181862.9444531556,42099714.39773337,39000.50463884078,9.263840668938256e-4,0.012257129021483834
+bekken,8,Dijle- en Zennebekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,3181862.9444531556,19810858.289480627,28682.2747417739,0.0014478057599858715,0.009014302389037478
+bekken,8,Dijle- en Zennebekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,3181862.9444531556,20118338.089914955,27726.51363073205,0.0013781711743193622,0.00871392455135971
+bekken,8,Dijle- en Zennebekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,3181862.9444531556,34992049.30216562,18940.0215934162,5.412664296927594e-4,0.005952494473853364
+bekken,8,Dijle- en Zennebekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,3181862.9444531556,4433453.726939113,14973.315740311466,0.0033773479238835198,0.004705833029802238
+bekken,8,Dijle- en Zennebekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,3181862.9444531556,13193134.972989114,8142.600190205572,6.171846348025906e-4,0.0025590669153114586
+bekken,8,Dijle- en Zennebekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,3181862.9444531556,5851494.7458947385,8012.600980887706,0.001369325502088017,0.002518210595731607
+bekken,8,Dijle- en Zennebekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,3181862.9444531556,20748746.299556136,7495.679341053819,3.612593856436603e-4,0.0023557517944387918
+bekken,8,Dijle- en Zennebekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,3181862.9444531556,4738254.999539563,6554.9601318868445,0.001383412275726785,0.002060101345129873
+bekken,8,Dijle- en Zennebekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,3181862.9444531556,1899988.6146363558,6143.568098993972,0.003233476270156391,0.0019308085251452663
+bekken,8,Dijle- en Zennebekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,3181862.9444531556,2008024.13755169,4465.571648937192,0.002223863531033994,0.0014034456313468454
+bekken,8,Dijle- en Zennebekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,3181862.9444531556,62803.147491538955,3857.102392936591,0.061415749799104136,0.0012122151268836264
+bekken,8,Dijle- en Zennebekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,3181862.9444531556,9491181.171781233,3073.8143751033713,3.238600464441984e-4,9.660423559292074e-4
+bekken,8,Dijle- en Zennebekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,3181862.9444531556,881958.5734755462,2938.3606717737857,0.0033316311674306287,9.2347179091926e-4
+bekken,8,Dijle- en Zennebekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,3181862.9444531556,1359617.7000355395,2310.415779193281,0.0016993128135452257,7.261204582117398e-4
+bekken,8,Dijle- en Zennebekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,3181862.9444531556,5464161.964376341,2167.4349392078293,3.9666374337701615e-4,6.811842549617834e-4
+bekken,8,Dijle- en Zennebekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,3181862.9444531556,NA,0,NA,0
+bekken,8,Dijle- en Zennebekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,3181862.9444531556,1786703.5085355677,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Egeria densa,Egeria,0,39C7S,30,3181862.9444531556,654113.4891197898,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,3181862.9444531556,444346.08823101554,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,3181862.9444531556,NA,0,NA,0
+bekken,8,Dijle- en Zennebekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,3181862.9444531556,1014556.8259778942,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,3181862.9444531556,1666057.3216922977,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,3181862.9444531556,2015874.509050872,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,3181862.9444531556,NA,0,NA,0
+bekken,8,Dijle- en Zennebekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,3181862.9444531556,368447.0625781674,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,3181862.9444531556,3866271.40104125,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,3181862.9444531556,7037028.752155317,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,3181862.9444531556,373982.8919869927,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,3181862.9444531556,299927.12181625055,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,3181862.9444531556,5497260.258456752,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,3181862.9444531556,188409.44247457,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,3181862.9444531556,1671083.348814081,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,3181862.9444531556,8887011.756998466,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,3181862.9444531556,323404.1670326701,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,3181862.9444531556,2106639.2072923346,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,3181862.9444531556,39209740.97053523,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,3181862.9444531556,96962.44629900387,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,3181862.9444531556,541391.9923279426,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,3181862.9444531556,31401.57374575903,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,3181862.9444531556,5440108.806421547,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,3181862.9444531556,328528.28050427564,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,3181862.9444531556,15256730.61906798,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,3181862.9444531556,31401.57374576677,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,3181862.9444531556,3300182.9598823595,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,3181862.9444531556,880753.8224428622,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,3181862.9444531556,862905.6471453249,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,3181862.9444531556,5441806.13101355,0,0,0
+bekken,8,Dijle- en Zennebekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,3181862.9444531556,317285.91307846585,0,0,0
+bekken,8,Dijle- en Zennebekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,3181862.9444531556,1279867.3407452486,0,0,0
+bekken,1,IJzerbekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,3427262.730523622,1037923299.9788871,985475.0765674494,0.00094946811251611315,0.28753998571241346
+bekken,1,IJzerbekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,3427262.730523622,176545240.468579,962034.2648243352,0.0054492223198481255,0.28070047162020584
+bekken,1,IJzerbekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,3427262.730523622,1472631736.399884,868825.4904293673,5.899815065464833e-4,0.25350419817293285
+bekken,1,IJzerbekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,3427262.730523622,2328532944.8984375,499378.73003715376,2.1446066766254618e-4,0.14570774676526124
+bekken,1,IJzerbekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,3427262.730523622,42099714.39773337,430161.26345517533,0.010217676523675777,0.12551161007415812
+bekken,1,IJzerbekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,3427262.730523622,71782838.16605812,217767.94951674234,0.003033704922797438,0.06353990535282698
+bekken,1,IJzerbekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,3427262.730523622,129958115.56599966,216666.0663118348,0.0016671992000514982,0.06321840003165799
+bekken,1,IJzerbekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,3427262.730523622,278702451.7464905,182951.02398186023,6.564385165447831e-4,0.05338109108253534
+bekken,1,IJzerbekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,3427262.730523622,383676344.4829382,173954.95927225152,4.5338984738994554e-4,0.050756236959304965
+bekken,1,IJzerbekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,3427262.730523622,141226127.14470387,105937.75384513555,7.501285773884392e-4,0.030910310114728272
+bekken,1,IJzerbekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,3427262.730523622,7037028.752155317,73212.41307709765,0.010403881475498304,0.021361774346932587
+bekken,1,IJzerbekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,3427262.730523622,28868273.252929255,38004.04767674369,0.0013164641800280672,0.011088746520152943
+bekken,1,IJzerbekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,3427262.730523622,51520192.4332632,30480.296285553926,5.916184479519685e-4,0.008893481090344393
+bekken,1,IJzerbekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,3427262.730523622,34992049.30216562,29529.1601561877,8.438819887682363e-4,0.008615960455321203
+bekken,1,IJzerbekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,3427262.730523622,26637430.160433047,23732.40244024653,8.909418925665879e-4,0.006924593854122371
+bekken,1,IJzerbekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,3427262.730523622,8268375.53807728,21416.848403925876,0.0025902123464636596,0.006248966037294077
+bekken,1,IJzerbekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,3427262.730523622,19810858.289480627,14914.332048757455,7.528362391384537e-4,0.004351674564056203
+bekken,1,IJzerbekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,3427262.730523622,20748746.299556136,14651.993341427798,7.061628268952923e-4,0.004275129890374423
+bekken,1,IJzerbekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,3427262.730523622,39209740.97053523,14222.91604751957,3.627393524024451e-4,0.0041499345588094354
+bekken,1,IJzerbekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,3427262.730523622,15256730.61906798,13765.437683541812,9.022534399563732e-4,0.004016452418702872
+bekken,1,IJzerbekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,3427262.730523622,14395428.990548536,7154.888544522502,4.970250312943169e-4,0.00208763935160272
+bekken,1,IJzerbekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,3427262.730523622,5464161.964376341,6571.929410935205,0.0012027332743394074,0.0019175446785578462
+bekken,1,IJzerbekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,3427262.730523622,33626762.237314865,6538.4813038483035,1.9444278511574026e-4,0.0019077852554505925
+bekken,1,IJzerbekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,3427262.730523622,9491181.171781233,4868.128712278398,5.129107351519226e-4,0.0014204130511857893
+bekken,1,IJzerbekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,3427262.730523622,8887011.756998466,4258.183338107598,4.791468104848972e-4,0.0012424443857728487
+bekken,1,IJzerbekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,3427262.730523622,2008024.13755169,4193.601084462327,0.00208842165093465,0.0012236007024245914
+bekken,1,IJzerbekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,3427262.730523622,4738254.999539563,1005.590092829063,2.1222793896208213e-4,2.9340910571960365e-4
+bekken,1,IJzerbekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,3427262.730523622,NA,0,NA,0
+bekken,1,IJzerbekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,3427262.730523622,1786703.5085355677,0,0,0
+bekken,1,IJzerbekken,planten,Egeria densa,Egeria,0,39C7S,30,3427262.730523622,654113.4891197898,0,0,0
+bekken,1,IJzerbekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,3427262.730523622,444346.08823101554,0,0,0
+bekken,1,IJzerbekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,3427262.730523622,NA,0,NA,0
+bekken,1,IJzerbekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,3427262.730523622,1014556.8259778942,0,0,0
+bekken,1,IJzerbekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,3427262.730523622,1666057.3216922977,0,0,0
+bekken,1,IJzerbekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,3427262.730523622,2015874.509050872,0,0,0
+bekken,1,IJzerbekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,3427262.730523622,NA,0,NA,0
+bekken,1,IJzerbekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,3427262.730523622,368447.0625781674,0,0,0
+bekken,1,IJzerbekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,3427262.730523622,3866271.40104125,0,0,0
+bekken,1,IJzerbekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,3427262.730523622,4433453.726939113,0,0,0
+bekken,1,IJzerbekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,3427262.730523622,62803.147491538955,0,0,0
+bekken,1,IJzerbekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,3427262.730523622,1359617.7000355395,0,0,0
+bekken,1,IJzerbekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,3427262.730523622,373982.8919869927,0,0,0
+bekken,1,IJzerbekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,3427262.730523622,20118338.089914955,0,0,0
+bekken,1,IJzerbekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,3427262.730523622,299927.12181625055,0,0,0
+bekken,1,IJzerbekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,3427262.730523622,5497260.258456752,0,0,0
+bekken,1,IJzerbekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,3427262.730523622,881958.5734755462,0,0,0
+bekken,1,IJzerbekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,3427262.730523622,188409.44247457,0,0,0
+bekken,1,IJzerbekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,3427262.730523622,1671083.348814081,0,0,0
+bekken,1,IJzerbekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,3427262.730523622,323404.1670326701,0,0,0
+bekken,1,IJzerbekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,3427262.730523622,2106639.2072923346,0,0,0
+bekken,1,IJzerbekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,3427262.730523622,1899988.6146363558,0,0,0
+bekken,1,IJzerbekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,3427262.730523622,96962.44629900387,0,0,0
+bekken,1,IJzerbekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,3427262.730523622,5851494.7458947385,0,0,0
+bekken,1,IJzerbekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,3427262.730523622,541391.9923279426,0,0,0
+bekken,1,IJzerbekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,3427262.730523622,31401.57374575903,0,0,0
+bekken,1,IJzerbekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,3427262.730523622,5440108.806421547,0,0,0
+bekken,1,IJzerbekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,3427262.730523622,328528.28050427564,0,0,0
+bekken,1,IJzerbekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,3427262.730523622,31401.57374576677,0,0,0
+bekken,1,IJzerbekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,3427262.730523622,3300182.9598823595,0,0,0
+bekken,1,IJzerbekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,3427262.730523622,880753.8224428622,0,0,0
+bekken,1,IJzerbekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,3427262.730523622,862905.6471453249,0,0,0
+bekken,1,IJzerbekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,3427262.730523622,5441806.13101355,0,0,0
+bekken,1,IJzerbekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,3427262.730523622,317285.91307846585,0,0,0
+bekken,1,IJzerbekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,3427262.730523622,1279867.3407452486,0,0,0
+bekken,1,IJzerbekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,3427262.730523622,13193134.972989114,0,0,0
+bekken,5,Leiebekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,1313267.4486422846,176545240.468579,673551.1964587683,0.0038151761818730253,0.5128819701996848
+bekken,5,Leiebekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,1313267.4486422846,129958115.56599966,544803.6612144824,0.004192148053561165,0.4148459339167548
+bekken,5,Leiebekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,1313267.4486422846,278702451.7464905,408970.8306802239,0.0014674102366786007,0.3114147320890626
+bekken,5,Leiebekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,1313267.4486422846,2328532944.8984375,399491.8651451351,1.7156375907000944e-4,0.30419688355037494
+bekken,5,Leiebekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,1313267.4486422846,1037923299.9788871,362059.5131396741,3.488307017937057e-4,0.27569366279046026
+bekken,5,Leiebekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,1313267.4486422846,1472631736.399884,334044.66197516635,2.2683516436485286e-4,0.2543614876927901
+bekken,5,Leiebekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,1313267.4486422846,383676344.4829382,264012.5518955337,6.881126649893687e-4,0.20103487082428018
+bekken,5,Leiebekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,1313267.4486422846,34992049.30216562,177337.44930866978,0.005067935512359219,0.13503528888347097
+bekken,5,Leiebekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,1313267.4486422846,51520192.4332632,66426.93932437262,0.0012893379505602375,0.05058142527864206
+bekken,5,Leiebekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,1313267.4486422846,141226127.14470387,51419.84621145186,3.640958457974691e-4,0.039154131372563926
+bekken,5,Leiebekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,1313267.4486422846,28868273.252929255,50167.206725946,0.0017377972796088713,0.038200297112222746
+bekken,5,Leiebekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,1313267.4486422846,71782838.16605812,50076.424483015944,6.976099825862574e-4,0.038131170109171
+bekken,5,Leiebekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,1313267.4486422846,26637430.160433047,18542.2317943175,6.960968713062994e-4,0.014119158906654772
+bekken,5,Leiebekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,1313267.4486422846,15256730.61906798,10106.459818157775,6.624263133758581e-4,0.007695660033762575
+bekken,5,Leiebekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,1313267.4486422846,39209740.97053523,7657.944010390085,1.9530718185934372e-4,0.005831214364071244
+bekken,5,Leiebekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,1313267.4486422846,9491181.171781233,6319.651160050656,6.658445398597982e-4,0.00481215853372761
+bekken,5,Leiebekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,1313267.4486422846,1359617.7000355395,5596.227010611736,0.00411602982990399,0.0042613003287314925
+bekken,5,Leiebekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,1313267.4486422846,5851494.7458947385,5569.302076010893,9.517742590332453e-4,0.004240798080976339
+bekken,5,Leiebekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,1313267.4486422846,42099714.39773337,5178.386200491998,1.2300288195709946e-4,0.003943131466363267
+bekken,5,Leiebekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,1313267.4486422846,33626762.237314865,5101.708926122432,1.5171573433439808e-4,0.0038847448258896617
+bekken,5,Leiebekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,1313267.4486422846,1786703.5085355677,5036.652446220476,0.0028189637632427653,0.003835206949983871
+bekken,5,Leiebekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,1313267.4486422846,20748746.299556136,4416.332050025125,2.1284813965456796e-4,0.0033628580793584194
+bekken,5,Leiebekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,1313267.4486422846,7037028.752155317,4255.529102682878,6.047337949812248e-4,0.003240413144392208
+bekken,5,Leiebekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,1313267.4486422846,NA,0,NA,0
+bekken,5,Leiebekken,planten,Egeria densa,Egeria,0,39C7S,30,1313267.4486422846,654113.4891197898,0,0,0
+bekken,5,Leiebekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,1313267.4486422846,8268375.53807728,0,0,0
+bekken,5,Leiebekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,1313267.4486422846,444346.08823101554,0,0,0
+bekken,5,Leiebekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,1313267.4486422846,5464161.964376341,0,0,0
+bekken,5,Leiebekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,1313267.4486422846,NA,0,NA,0
+bekken,5,Leiebekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,1313267.4486422846,2008024.13755169,0,0,0
+bekken,5,Leiebekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,1313267.4486422846,1014556.8259778942,0,0,0
+bekken,5,Leiebekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,1313267.4486422846,1666057.3216922977,0,0,0
+bekken,5,Leiebekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,1313267.4486422846,2015874.509050872,0,0,0
+bekken,5,Leiebekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,1313267.4486422846,NA,0,NA,0
+bekken,5,Leiebekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,1313267.4486422846,368447.0625781674,0,0,0
+bekken,5,Leiebekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,1313267.4486422846,3866271.40104125,0,0,0
+bekken,5,Leiebekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,1313267.4486422846,4433453.726939113,0,0,0
+bekken,5,Leiebekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,1313267.4486422846,62803.147491538955,0,0,0
+bekken,5,Leiebekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,1313267.4486422846,373982.8919869927,0,0,0
+bekken,5,Leiebekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,1313267.4486422846,20118338.089914955,0,0,0
+bekken,5,Leiebekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,1313267.4486422846,299927.12181625055,0,0,0
+bekken,5,Leiebekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,1313267.4486422846,14395428.990548536,0,0,0
+bekken,5,Leiebekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,1313267.4486422846,5497260.258456752,0,0,0
+bekken,5,Leiebekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,1313267.4486422846,881958.5734755462,0,0,0
+bekken,5,Leiebekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,1313267.4486422846,188409.44247457,0,0,0
+bekken,5,Leiebekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,1313267.4486422846,1671083.348814081,0,0,0
+bekken,5,Leiebekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,1313267.4486422846,8887011.756998466,0,0,0
+bekken,5,Leiebekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,1313267.4486422846,323404.1670326701,0,0,0
+bekken,5,Leiebekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,1313267.4486422846,2106639.2072923346,0,0,0
+bekken,5,Leiebekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,1313267.4486422846,1899988.6146363558,0,0,0
+bekken,5,Leiebekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,1313267.4486422846,4738254.999539563,0,0,0
+bekken,5,Leiebekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,1313267.4486422846,96962.44629900387,0,0,0
+bekken,5,Leiebekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,1313267.4486422846,541391.9923279426,0,0,0
+bekken,5,Leiebekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,1313267.4486422846,31401.57374575903,0,0,0
+bekken,5,Leiebekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,1313267.4486422846,5440108.806421547,0,0,0
+bekken,5,Leiebekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,1313267.4486422846,328528.28050427564,0,0,0
+bekken,5,Leiebekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,1313267.4486422846,31401.57374576677,0,0,0
+bekken,5,Leiebekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,1313267.4486422846,3300182.9598823595,0,0,0
+bekken,5,Leiebekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,1313267.4486422846,19810858.289480627,0,0,0
+bekken,5,Leiebekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,1313267.4486422846,880753.8224428622,0,0,0
+bekken,5,Leiebekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,1313267.4486422846,862905.6471453249,0,0,0
+bekken,5,Leiebekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,1313267.4486422846,5441806.13101355,0,0,0
+bekken,5,Leiebekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,1313267.4486422846,317285.91307846585,0,0,0
+bekken,5,Leiebekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,1313267.4486422846,1279867.3407452486,0,0,0
+bekken,5,Leiebekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,1313267.4486422846,13193134.972989114,0,0,0
+bekken,11,Maasbekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,2669248.5487318877,1472631736.399884,782565.4030209386,5.314060424462004e-4,0.29317816933635554
+bekken,11,Maasbekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,2669248.5487318877,278702451.7464905,667750.8938953565,0.002395927591274823,0.25016437461868923
+bekken,11,Maasbekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,2669248.5487318877,1037923299.9788871,595527.7209942861,5.73768525098531e-4,0.22310688200138226
+bekken,11,Maasbekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,2669248.5487318877,176545240.468579,311029.5830450214,0.0017617556962708238,0.1165232751340395
+bekken,11,Maasbekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,2669248.5487318877,383676344.4829382,284590.99914011516,7.417475776976673e-4,0.10661839613074596
+bekken,11,Maasbekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,2669248.5487318877,2328532944.8984375,283183.14281614026,1.2161440250891177e-4,0.10609096067530897
+bekken,11,Maasbekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,2669248.5487318877,26637430.160433047,191425.0324279389,0.00718631757174082,0.07171495232951668
+bekken,11,Maasbekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,2669248.5487318877,129958115.56599966,176382.8069495844,0.0013572281052352426,0.06607957398099204
+bekken,11,Maasbekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,2669248.5487318877,34992049.30216562,158794.04033257635,0.004538003446478591,0.05949016640208217
+bekken,11,Maasbekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,2669248.5487318877,141226127.14470387,77564.89037068584,5.492247924579203e-4,0.029058699088751225
+bekken,11,Maasbekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,2669248.5487318877,71782838.16605812,76919.3367419987,0.0010715560809125171,0.02881685063706102
+bekken,11,Maasbekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,2669248.5487318877,33626762.237314865,67324.22969392818,0.0020021026472545724,0.025222165888565424
+bekken,11,Maasbekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,2669248.5487318877,20748746.299556136,62202.07508663601,0.002997871494913727,0.023303215849339736
+bekken,11,Maasbekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,2669248.5487318877,28868273.252929255,42797.47901036452,0.0014825091419703072,0.016033530871711756
+bekken,11,Maasbekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,2669248.5487318877,15256730.61906798,40715.990251852636,0.0026687231536332875,0.015253727597303021
+bekken,11,Maasbekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,2669248.5487318877,4738254.999539563,28801.209328075514,0.006078442238941182,0.010790006551378835
+bekken,11,Maasbekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,2669248.5487318877,19810858.289480627,26406.58909627051,0.0013329351363990196,0.009892892555403208
+bekken,11,Maasbekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,2669248.5487318877,3866271.40104125,19703.868109356234,0.005096348927819619,0.007381803436295653
+bekken,11,Maasbekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,2669248.5487318877,5440108.806421547,14782.521406597245,0.00271732090893988,0.0055380835230275415
+bekken,11,Maasbekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,2669248.5487318877,1786703.5085355677,11712.827282523824,0.006555551733440085,0.004388061684285032
+bekken,11,Maasbekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,2669248.5487318877,42099714.39773337,9741.9727152634,2.3140234689544365e-4,0.003649706101701034
+bekken,11,Maasbekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,2669248.5487318877,9491181.171781233,9258.989365770103,9.755360474309065e-4,0.0034687625362459723
+bekken,11,Maasbekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,2669248.5487318877,5464161.964376341,9110.460724646602,0.0016673116177818928,0.003413118171020387
+bekken,11,Maasbekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,2669248.5487318877,20118338.089914955,7777.488633806453,3.865870331359627e-4,0.0029137371405526845
+bekken,11,Maasbekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,2669248.5487318877,1359617.7000355395,5736.171628003358,0.004218959217619348,0.0021489837020716974
+bekken,11,Maasbekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,2669248.5487318877,13193134.972989114,5590.087487135839,4.237118394210831e-4,0.002094255137758374
+bekken,11,Maasbekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,2669248.5487318877,5441806.13101355,5242.69977030572,9.634117137005126e-4,0.001964110750494342
+bekken,11,Maasbekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,2669248.5487318877,880753.8224428622,4497.45738052603,0.005106372820559398,0.0016849151730971967
+bekken,11,Maasbekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,2669248.5487318877,328528.28050427564,4234.71221408344,0.01288994727511237,0.0015864810401771225
+bekken,11,Maasbekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,2669248.5487318877,2015874.509050872,3977.2464609886756,0.0019729633184663218,0.0014900247722821444
+bekken,11,Maasbekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,2669248.5487318877,373982.8919869927,3169.5612488891493,0.008475150379337108,0.0011874357861484841
+bekken,11,Maasbekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,2669248.5487318877,4433453.726939113,2207.686050703225,4.979607743030234e-4,8.270814839450067e-4
+bekken,11,Maasbekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,2669248.5487318877,7037028.752155317,1992.3719325674174,2.831268711183238e-4,7.464167896668737e-4
+bekken,11,Maasbekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,2669248.5487318877,368447.0625781674,1567.1412501732848,0.004253368826466923,5.871095259816871e-4
+bekken,11,Maasbekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,2669248.5487318877,14395428.990548536,484.5908734358145,3.3662829621401176e-5,1.8154580384282122e-4
+bekken,11,Maasbekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,2669248.5487318877,8268375.53807728,464.9583320110105,5.623333505714612e-5,1.7419072204119166e-4
+bekken,11,Maasbekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,2669248.5487318877,39209740.97053523,61.82795467337564,1.5768519032002077e-6,2.3163056397557656e-5
+bekken,11,Maasbekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,2669248.5487318877,NA,0,NA,0
+bekken,11,Maasbekken,planten,Egeria densa,Egeria,0,39C7S,30,2669248.5487318877,654113.4891197898,0,0,0
+bekken,11,Maasbekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,2669248.5487318877,51520192.4332632,0,0,0
+bekken,11,Maasbekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,2669248.5487318877,444346.08823101554,0,0,0
+bekken,11,Maasbekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,2669248.5487318877,NA,0,NA,0
+bekken,11,Maasbekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,2669248.5487318877,2008024.13755169,0,0,0
+bekken,11,Maasbekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,2669248.5487318877,1014556.8259778942,0,0,0
+bekken,11,Maasbekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,2669248.5487318877,1666057.3216922977,0,0,0
+bekken,11,Maasbekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,2669248.5487318877,NA,0,NA,0
+bekken,11,Maasbekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,2669248.5487318877,62803.147491538955,0,0,0
+bekken,11,Maasbekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,2669248.5487318877,299927.12181625055,0,0,0
+bekken,11,Maasbekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,2669248.5487318877,5497260.258456752,0,0,0
+bekken,11,Maasbekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,2669248.5487318877,881958.5734755462,0,0,0
+bekken,11,Maasbekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,2669248.5487318877,188409.44247457,0,0,0
+bekken,11,Maasbekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,2669248.5487318877,1671083.348814081,0,0,0
+bekken,11,Maasbekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,2669248.5487318877,8887011.756998466,0,0,0
+bekken,11,Maasbekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,2669248.5487318877,323404.1670326701,0,0,0
+bekken,11,Maasbekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,2669248.5487318877,2106639.2072923346,0,0,0
+bekken,11,Maasbekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,2669248.5487318877,1899988.6146363558,0,0,0
+bekken,11,Maasbekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,2669248.5487318877,96962.44629900387,0,0,0
+bekken,11,Maasbekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,2669248.5487318877,5851494.7458947385,0,0,0
+bekken,11,Maasbekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,2669248.5487318877,541391.9923279426,0,0,0
+bekken,11,Maasbekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,2669248.5487318877,31401.57374575903,0,0,0
+bekken,11,Maasbekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,2669248.5487318877,31401.57374576677,0,0,0
+bekken,11,Maasbekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,2669248.5487318877,3300182.9598823595,0,0,0
+bekken,11,Maasbekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,2669248.5487318877,862905.6471453249,0,0,0
+bekken,11,Maasbekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,2669248.5487318877,317285.91307846585,0,0,0
+bekken,11,Maasbekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,2669248.5487318877,1279867.3407452486,0,0,0
+bekken,10,Netebekken,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,3229445.2633187133,1472631736.399884,1258727.5112334925,8.547469677046896e-4,0.3897658602641778
+bekken,10,Netebekken,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,3229445.2633187133,1037923299.9788871,1194000.259705502,0.0011503742711333196,0.3697230212468433
+bekken,10,Netebekken,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,3229445.2633187133,42099714.39773337,955733.8078805496,0.022701669632514323,0.2959436466492073
+bekken,10,Netebekken,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,3229445.2633187133,2328532944.8984375,404152.62627624307,1.7356534600968286e-4,0.12514614533547438
+bekken,10,Netebekken,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,3229445.2633187133,51520192.4332632,383498.7191893939,0.007443658516729336,0.11875064846130712
+bekken,10,Netebekken,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,3229445.2633187133,278702451.7464905,382346.8661540474,0.0013718819614182388,0.11839397635776361
+bekken,10,Netebekken,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,3229445.2633187133,13193134.972989114,278314.6065051926,0.021095411141855088,0.08618031389675415
+bekken,10,Netebekken,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,3229445.2633187133,34992049.30216562,269136.42717290734,0.007691359395639934,0.08333828420313012
+bekken,10,Netebekken,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,3229445.2633187133,383676344.4829382,265038.17603086965,6.907858142467674e-4,0.08206925785096147
+bekken,10,Netebekken,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,3229445.2633187133,33626762.237314865,211138.22317174953,0.006278874596420531,0.0653790994911538
+bekken,10,Netebekken,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,3229445.2633187133,28868273.252929255,120662.23838208469,0.004179752537496891,0.03736314708678082
+bekken,10,Netebekken,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,3229445.2633187133,26637430.160433047,110406.31299265758,0.004144780946498883,0.03418739256760135
+bekken,10,Netebekken,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,3229445.2633187133,15256730.61906798,109788.3991058337,0.007196063288200115,0.03399605509740411
+bekken,10,Netebekken,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,3229445.2633187133,71782838.16605812,96682.6799519581,0.0013468773654267915,0.029937859932204866
+bekken,10,Netebekken,planten,Pistia stratiotes,Watersla,4,4J9VH,61,3229445.2633187133,1359617.7000355395,88224.65740320075,0.06488931219481375,0.027318827293743134
+bekken,10,Netebekken,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,3229445.2633187133,129958115.56599966,79858.21215726004,6.144919215660971e-4,0.024728151631588393
+bekken,10,Netebekken,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,3229445.2633187133,20748746.299556136,75681.50646994758,0.0036475218973382783,0.023434831774226787
+bekken,10,Netebekken,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,3229445.2633187133,176545240.468579,58092.96109483517,3.2905424660923885e-4,0.017988526312762584
+bekken,10,Netebekken,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,3229445.2633187133,5441806.13101355,56880.47186053398,0.01045249876440193,0.017613078167512033
+bekken,10,Netebekken,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,3229445.2633187133,141226127.14470387,56836.14658674012,4.024478170990582e-4,0.017599352815267387
+bekken,10,Netebekken,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,3229445.2633187133,8268375.53807728,40987.09133544869,0.0049570911658156,0.012691681695613766
+bekken,10,Netebekken,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,3229445.2633187133,9491181.171781233,40121.47381943825,0.004227237168196269,0.012423642622203091
+bekken,10,Netebekken,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,3229445.2633187133,20118338.089914955,40083.68520258824,0.001992395446554387,0.012411941350384297
+bekken,10,Netebekken,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,3229445.2633187133,5440108.806421547,38824.91675550628,0.007136790482880975,0.012022162814305813
+bekken,10,Netebekken,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,3229445.2633187133,19810858.289480627,36236.154346261785,0.0018291057266056378,0.0112205507112463
+bekken,10,Netebekken,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,3229445.2633187133,14395428.990548536,34181.51108615968,0.002374469778469394,0.010584328978851719
+bekken,10,Netebekken,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,3229445.2633187133,373982.8919869927,28121.056741395252,0.07519343088660141,0.008707705023152143
+bekken,10,Netebekken,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,3229445.2633187133,5851494.7458947385,19278.457265210116,0.003294620964794576,0.005969587868288799
+bekken,10,Netebekken,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,3229445.2633187133,5497260.258456752,18126.418245382447,0.0032973549355785974,0.005612858174519725
+bekken,10,Netebekken,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,3229445.2633187133,3300182.9598823595,14085.306438952035,0.00426803804824631,0.004361525057860056
+bekken,10,Netebekken,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,3229445.2633187133,39209740.97053523,6181.967698417808,1.576640790119818e-4,0.0019142506512294804
+bekken,10,Netebekken,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,3229445.2633187133,7037028.752155317,5881.071689843782,8.357322240643843e-4,0.001821077990280023
+bekken,10,Netebekken,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,3229445.2633187133,2015874.509050872,5074.694104401755,0.0025173660769147073,0.0015713826030873137
+bekken,10,Netebekken,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,3229445.2633187133,4738254.999539563,2663.0566122628516,5.620331984077751e-4,8.246173553429988e-4
+bekken,10,Netebekken,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,3229445.2633187133,8887011.756998466,2584.764798869557,2.908474602651528e-4,8.003742401917487e-4
+bekken,10,Netebekken,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,3229445.2633187133,1899988.6146363558,1959.2291266731918,0.001031179403697729,6.066766787865622e-4
+bekken,10,Netebekken,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,3229445.2633187133,4433453.726939113,409.1368146009627,9.228399342817402e-5,1.266895027601479e-4
+bekken,10,Netebekken,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,3229445.2633187133,NA,0,NA,0
+bekken,10,Netebekken,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,3229445.2633187133,1786703.5085355677,0,0,0
+bekken,10,Netebekken,planten,Egeria densa,Egeria,0,39C7S,30,3229445.2633187133,654113.4891197898,0,0,0
+bekken,10,Netebekken,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,3229445.2633187133,444346.08823101554,0,0,0
+bekken,10,Netebekken,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,3229445.2633187133,5464161.964376341,0,0,0
+bekken,10,Netebekken,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,3229445.2633187133,NA,0,NA,0
+bekken,10,Netebekken,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,3229445.2633187133,2008024.13755169,0,0,0
+bekken,10,Netebekken,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,3229445.2633187133,1014556.8259778942,0,0,0
+bekken,10,Netebekken,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,3229445.2633187133,1666057.3216922977,0,0,0
+bekken,10,Netebekken,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,3229445.2633187133,NA,0,NA,0
+bekken,10,Netebekken,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,3229445.2633187133,368447.0625781674,0,0,0
+bekken,10,Netebekken,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,3229445.2633187133,3866271.40104125,0,0,0
+bekken,10,Netebekken,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,3229445.2633187133,62803.147491538955,0,0,0
+bekken,10,Netebekken,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,3229445.2633187133,299927.12181625055,0,0,0
+bekken,10,Netebekken,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,3229445.2633187133,881958.5734755462,0,0,0
+bekken,10,Netebekken,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,3229445.2633187133,188409.44247457,0,0,0
+bekken,10,Netebekken,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,3229445.2633187133,1671083.348814081,0,0,0
+bekken,10,Netebekken,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,3229445.2633187133,323404.1670326701,0,0,0
+bekken,10,Netebekken,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,3229445.2633187133,2106639.2072923346,0,0,0
+bekken,10,Netebekken,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,3229445.2633187133,96962.44629900387,0,0,0
+bekken,10,Netebekken,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,3229445.2633187133,541391.9923279426,0,0,0
+bekken,10,Netebekken,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,3229445.2633187133,31401.57374575903,0,0,0
+bekken,10,Netebekken,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,3229445.2633187133,328528.28050427564,0,0,0
+bekken,10,Netebekken,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,3229445.2633187133,31401.57374576677,0,0,0
+bekken,10,Netebekken,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,3229445.2633187133,880753.8224428622,0,0,0
+bekken,10,Netebekken,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,3229445.2633187133,862905.6471453249,0,0,0
+bekken,10,Netebekken,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,3229445.2633187133,317285.91307846585,0,0,0
+bekken,10,Netebekken,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,3229445.2633187133,1279867.3407452486,0,0,0
+totaal,VMM,VMM totaal,dieren,Alopochen aegyptiaca,Nijlgans,2,C5KM,213415,30098751.431892946,1472631736.399884,11147539.954664681,0.007569808309249717,0.3703655276162929
+totaal,VMM,VMM totaal,dieren,Branta canadensis,Canadese gans,0,5WRC3,209442,30098751.431892946,1037923299.9788871,10072946.654398765,0.009704904644306246,0.3346632725676909
+totaal,VMM,VMM totaal,planten,Impatiens glandulifera,Reuzenbalsemien,2,3PJSV,44778,30098751.431892946,278702451.7464905,5801730.465527853,0.020816933719711744,0.1927565161184819
+totaal,VMM,VMM totaal,dieren,Ondatra zibethicus,Muskusrat,2,49JSC,36885,30098751.431892946,176545240.468579,5311142.111475432,0.03008374565849989,0.17645722359923846
+totaal,VMM,VMM totaal,dieren,Vespa velutina,Aziatische hoornaar,1,7G3C6,190948,30098751.431892946,2328532944.8984375,5208861.847758456,0.00223697150567292,0.17305906723556289
+totaal,VMM,VMM totaal,planten,Reynoutria japonica,Japanse duizendknoop,5,793ZB,50692,30098751.431892946,383676344.4829382,4151161.9488838883,0.010819436768973094,0.13791807803978454
+totaal,VMM,VMM totaal,planten,Ludwigia grandiflora,Grote waterteunisbloem,1,3WDB2,6650,30098751.431892946,42099714.39773337,3058359.906549045,0.0726456212423547,0.10161085629978575
+totaal,VMM,VMM totaal,dieren,Trachemys scripta,lettersierschildpad,1,C8JV7,6222,30098751.431892946,71782838.16605812,2045282.6526436715,0.028492641206415342,0.06795240850012366
+totaal,VMM,VMM totaal,planten,Heracleum mantegazzianum,Reuzenberenklauw,2,6LS3M,10605,30098751.431892946,129958115.56599966,1917144.1199117687,0.014752015382510997,0.06369513779499647
+totaal,VMM,VMM totaal,dieren,Pelophylax ridibundus,Meerkikker,NA,76CHR,9299,30098751.431892946,141226127.14470387,1775468.7801799318,0.012571815258806478,0.05898812062677879
+totaal,VMM,VMM totaal,planten,Hydrocotyle ranunculoides,Grote waternavel,1,6MJYZ,4350,30098751.431892946,34992049.30216562,1682805.8997545997,0.048091093071546756,0.05590949191239478
+totaal,VMM,VMM totaal,dieren,Eriocheir sinensis,Chinese wolhandkrab,1,3B3LX,2719,30098751.431892946,51520192.4332632,1227003.1659699033,0.02381596628466217,0.04076591578047182
+totaal,VMM,VMM totaal,planten,Elodea nuttallii,Smalle waterpest,2,39C89,1861,30098751.431892946,26637430.160433047,950911.8979636618,0.03569833472059689,0.031593067908991926
+totaal,VMM,VMM totaal,dieren,Lepomis gibbosus,Zonnebaars,3,3TG2F,2891,30098751.431892946,33626762.237314865,614527.079512151,0.018274940512417934,0.02041702895559288
+totaal,VMM,VMM totaal,dieren,Pseudorasbora parva,Blauwbandgrondel,1,4P9F3,1881,30098751.431892946,28868273.252929255,577068.3357375495,0.01998970740929212,0.019172500794371224
+totaal,VMM,VMM totaal,planten,Myriophyllum aquaticum,Parelvederkruid,1,458YG,1573,30098751.431892946,20748746.299556136,455449.0072624222,0.02195067599203164,0.015131823932730437
+totaal,VMM,VMM totaal,dieren,Faxonius limosus,Gevlekte Amerikaanse rivierkreeft,1,7TVRJ,1156,30098751.431892946,15256730.61906798,414451.90889981313,0.027165184943478516,0.013769737586545056
+totaal,VMM,VMM totaal,dieren,Procambarus clarkii,Rode Amerikaanse rivierkreeft,1,7WLRT,1197,30098751.431892946,19810858.289480627,372745.9186077623,0.018815233199951098,0.012384099036506774
+totaal,VMM,VMM totaal,planten,Crassula helmsii,Watercrassula,5,6BBL4,6774,30098751.431892946,39209740.97053523,367011.67095254216,0.009360216667290375,0.012193584567220713
+totaal,VMM,VMM totaal,dieren,Threskiornis aethiopicus,Heilige ibis,1,56LQB,613,30098751.431892946,8887011.756998466,302044.6603567023,0.0339872016168814,0.010035122587731418
+totaal,VMM,VMM totaal,dieren,Lithobates catesbeianus,Amerikaanse Stierkikker,1,VJF78,1929,30098751.431892946,13193134.972989114,301716.9469381337,0.022869238248214095,0.010024234647103378
+totaal,VMM,VMM totaal,planten,Reynoutria x bohemica,Boheemse duizendknoop,NA,4RV9L,1989,30098751.431892946,14395428.990548536,205799.41171901822,0.014296163862441189,0.0068374733810702545
+totaal,VMM,VMM totaal,planten,Aponogeton distachyos,Kaapse waterlelie,0,5VP92,205,30098751.431892946,2106639.2072923346,205744.90732699825,0.0976649948480938,0.0068356625288113725
+totaal,VMM,VMM totaal,planten,Myriophyllum heterophyllum,Ongelijkbladig vederkruid,2,458ZB,252,30098751.431892946,3866271.40104125,165673.79669757286,0.04285105196002386,0.005504341170844157
+totaal,VMM,VMM totaal,dieren,Procyon lotor,Wasbeer,1,4MPXY,1617,30098751.431892946,20118338.089914955,146983.75294114486,0.007305958985490247,0.004883383726854509
+totaal,VMM,VMM totaal,planten,Pontederia cordata,Snoekkruid,0,4LTW3,712,30098751.431892946,9491181.171781233,140640.6058373006,0.014818029841791149,0.004672639200849918
+totaal,VMM,VMM totaal,dieren,Oxyura jamaicensis,Rosse stekelstaart,1,4BMPH,663,30098751.431892946,7037028.752155317,139474.5667096677,0.019820093340807955,0.004633898752420641
+totaal,VMM,VMM totaal,planten,Erythranthe guttata,Gele maskerbloem,0,3BCS5,481,30098751.431892946,8268375.53807728,127143.788153275,0.015377118222044484,0.004224221341572067
+totaal,VMM,VMM totaal,planten,Pistia stratiotes,Watersla,4,4J9VH,61,30098751.431892946,1359617.7000355395,118655.19672869543,0.08727100031545182,0.003942196638860147
+totaal,VMM,VMM totaal,dieren,Myocastor coypus,Beverrat,1,6RRQT,343,30098751.431892946,4738254.999539563,86375.88433141029,0.018229471469940684,0.0028697497478212836
+totaal,VMM,VMM totaal,dieren,Ameiurus nebulosus,Bruine amerikaanse dwergmeerval,NA,CQKG,413,30098751.431892946,5441806.13101355,68463.06216093994,0.012580944729133252,0.002274614690109563
+totaal,VMM,VMM totaal,dieren,Umbra pygmaea,Amerikaanse hondsvis,NA,7DGKY,958,30098751.431892946,5440108.806421547,57022.44625325377,0.010481857676439124,0.001894512015964629
+totaal,VMM,VMM totaal,planten,Petasites japonicus,Japans hoefblad,0,4FCZN,397,30098751.431892946,4433453.726939113,53061.478678620464,0.011968429569074238,0.0017629129500167896
+totaal,VMM,VMM totaal,planten,Pontederia crassipes,Waterhyacint,1,4LTW6,15,30098751.431892946,373982.8919869927,46282.46180362551,0.12375555886453556,0.0015376871000231638
+totaal,VMM,VMM totaal,dieren,Graptemys pseudogeographica,Zaagrugschildpad,NA,6KT7C,87,30098751.431892946,1899988.6146363558,43010.30204708701,0.022637136725852894,0.0014289729640251075
+totaal,VMM,VMM totaal,planten,Elodea canadensis,Canadese waterpest,NA,39C7P,72,30098751.431892946,1786703.5085355677,38845.29294981431,0.021741320126277136,0.0012905948287493894
+totaal,VMM,VMM totaal,planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,6WRZD,449,30098751.431892946,5851494.7458947385,38415.75909501431,0.0065651189590430455,0.001276324009052036
+totaal,VMM,VMM totaal,planten,Ludwigia peploides,Kleine waterteunisbloem,1,3WDCZ,179,30098751.431892946,1666057.3216922977,32066.045851250674,0.019246664225621955,0.001065361329814936
+totaal,VMM,VMM totaal,dieren,Procambarus acutus,Gestreepte Amerikaanse rivierkreeft,0,7WLQN,577,30098751.431892946,3300182.9598823595,31013.121517355925,0.009397394597316944,0.001030379003844462
+totaal,VMM,VMM totaal,planten,Sagittaria latifolia,Breedbladig pijlkruid,NA,4TYQL,481,30098751.431892946,5497260.258456752,25012.513169863443,0.004549996178802933,8.310149750384637e-4
+totaal,VMM,VMM totaal,dieren,Sinanodonta woodiana,Chinese vijvermossel,NA,4XJB8,82,30098751.431892946,1671083.348814081,23748.604865904665,0.014211502306427957,7.890229240785184e-4
+totaal,VMM,VMM totaal,planten,Houttuynia cordata,Moerasanemoon,0,3MR6R,218,30098751.431892946,5464161.964376341,21977.70174773647,0.00402215415484027,7.301864928672315e-4
+totaal,VMM,VMM totaal,dieren,Neovison vison,Amerikaanse Nerts,5,R6M2J,48,30098751.431892946,1279867.3407452486,19161.421127561385,0.014971411893676389,6.366184713980443e-4
+totaal,VMM,VMM totaal,planten,Lysichiton americanus,Moerasaronskelk,1,3WTZ6,105,30098751.431892946,2015874.509050872,9051.94056539043,0.004490329395381029,3.007413973922819e-4
+totaal,VMM,VMM totaal,planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,3RBY6,167,30098751.431892946,2008024.13755169,8659.172733399519,0.004312285181968644,2.876920909159099e-4
+totaal,VMM,VMM totaal,dieren,Sciurus carolinensis,Grijze eekhoorn,1,4VNCY,30,30098751.431892946,881958.5734755462,7104.298441789317,0.008055138478662677,2.3603299485245522e-4
+totaal,VMM,VMM totaal,planten,Saururus cernuus,Leids plantje,0,6XRNV,37,30098751.431892946,541391.9923279426,6226.4105206144595,0.011500743654965024,2.068660733221276e-4
+totaal,VMM,VMM totaal,dieren,Procambarus virginalis,Marmerkreeft,1,7WLYV,92,30098751.431892946,880753.8224428622,4497.457380526263,0.005106372820559662,1.494233869037076e-4
+totaal,VMM,VMM totaal,planten,Vallisneria spiralis,Vallisneria,NA,7FDNP,24,30098751.431892946,328528.28050427564,4234.71221408344,0.01288994727511237,1.4069394950370917e-4
+totaal,VMM,VMM totaal,dieren,Pimephales promelas,Dikkopelrits,NA,4HWST,2,30098751.431892946,62803.147491538955,3857.102392936591,0.061415749799104136,1.281482523175219e-4
+totaal,VMM,VMM totaal,dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,43NKK,97,30098751.431892946,368447.0625781674,1567.1412501732848,0.004253368826466923,5.206665312079111e-5
+totaal,VMM,VMM totaal,planten,Elodea callitrichoides,Sterrenkrooswaterpest,NA,39C7N,0,30098751.431892946,NA,0,NA,0
+totaal,VMM,VMM totaal,planten,Egeria densa,Egeria,0,39C7S,30,30098751.431892946,654113.4891197898,0,0,0
+totaal,VMM,VMM totaal,planten,Gunnera tinctoria,Reuzenrabarber,2,3HMCZ,17,30098751.431892946,444346.08823101554,0,0,0
+totaal,VMM,VMM totaal,planten,Hydrilla verticillata,Hydrilla,NA,3N52R,0,30098751.431892946,NA,0,NA,0
+totaal,VMM,VMM totaal,planten,Lagarosiphon major,Verspreidbladige waterpest,1,3RVTM,99,30098751.431892946,1014556.8259778942,0,0,0
+totaal,VMM,VMM totaal,dieren,Marisa cornuarietis,Marisa slak,5,3Y6ZH,0,30098751.431892946,NA,0,NA,0
+totaal,VMM,VMM totaal,dieren,Pseudemys concinna,Hiëroglyfensierschildpad,NA,4NM9N,12,30098751.431892946,299927.12181625055,0,0,0
+totaal,VMM,VMM totaal,dieren,Sciurus niger,Amerikaanse voseekhoorn,1,4VNDM,7,30098751.431892946,188409.44247457,0,0,0
+totaal,VMM,VMM totaal,dieren,Xenopus laevis,Afrikaanse klauwkikker,4,5CBC9,25,30098751.431892946,323404.1670326701,0,0,0
+totaal,VMM,VMM totaal,dieren,Pseudemys nelsoni,Florida roodbuikschildpad,NA,6WCBF,4,30098751.431892946,96962.44629900387,0,0,0
+totaal,VMM,VMM totaal,planten,Salvinia auriculata,geen Nederlandse naam,NA,79GL6,1,30098751.431892946,31401.57374575903,0,0,0
+totaal,VMM,VMM totaal,dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,7W7FR,1,30098751.431892946,31401.57374576677,0,0,0
+totaal,VMM,VMM totaal,planten,Zizania latifolia,Wilde rijst,0,8X9SZ,84,30098751.431892946,862905.6471453249,0,0,0
+totaal,VMM,VMM totaal,planten,Cabomba caroliniana,Waterwaaier,1,P482,18,30098751.431892946,317285.91307846585,0,0,0
