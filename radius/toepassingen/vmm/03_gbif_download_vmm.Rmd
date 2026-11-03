@@ -3,13 +3,12 @@ GBIF-download opstarten voor de geselecteerde VMM-soorten, op basis van de COL-c
 
 De GBIF-aanvraag wordt beperkt tot **België**. De selectie van waarnemingen **binnen Vlaanderen** gebeurt na het downloaden aan de hand van de Vlaamse grenslaag, zoals in de RadIUS-verwerking.
 
-## 1. Setup
-
 ```{r setup, message=FALSE}
 library(here)
 library(readr)
 library(dplyr)
 library(rgbif)
+library(sf)
 
 input_dir <- here("radius", "toepassingen", "vmm", "data", "input")
 ```
@@ -20,6 +19,11 @@ species_list_vmm <- read_csv(
   col_types = cols(col_code = col_character(), gbif_code = col_character())
 )
 
+vlaanderen <- st_read(
+  here("prius", "data", "spatial", "flanders_wgs84.geojson"),
+  quiet = TRUE
+)
+
 col_keys <- species_list_vmm %>%
   filter(!is.na(col_code), col_code != "") %>%
   pull(col_code) %>%
@@ -28,21 +32,129 @@ col_keys <- species_list_vmm %>%
 length(col_keys)
 ```
 
-```{r gbif-download, eval=FALSE}
-gbif_download <- occ_download(
-  pred_in("taxonKey", col_keys),
-  pred("country", "BE"),
-  pred_gte("year", 2015),
-  pred("hasCoordinate", TRUE),
-  pred("hasGeospatialIssue", FALSE),
-  checklistKey = "7ddf754f-d193-4cc9-b351-99906754a03b",
-  format = "DWCA",
-  user = rstudioapi::askForPassword("GBIF username"),
-  pwd = rstudioapi::askForPassword("GBIF password"),
-  email = rstudioapi::askForPassword("Email address for notification")
-)
+```{r gbif-download}
+# gbif_download <- occ_download(
+#   pred_in("taxonKey", col_keys),
+#   pred("country", "BE"),
+#   pred_gte("year", 2015),
+#   pred("hasCoordinate", TRUE),
+#   pred("hasGeospatialIssue", FALSE),
+#   checklistKey = "7ddf754f-d193-4cc9-b351-99906754a03b",
+#   format = "DWCA",
+#   user = rstudioapi::askForPassword("GBIF username"),
+#   pwd = rstudioapi::askForPassword("GBIF password"),
+#   email = rstudioapi::askForPassword("Email address for notification")
+# )
 
-paste0("https://www.gbif.org/occurrence/download/", gbif_download)
+download_key <- "0017847-261023074918325"
 ```
 
-De aanvraag start een download op de GBIF-servers, maar haalt het resultaat nog niet naar de lokale computer. Bewaar de downloadkey en gebruik die in de volgende verwerkingsstap.
+```{r get-occ-data}
+#gbif_zip <- occ_download_get(download_key, path = input_dir)
+occ_raw <- occ_download_import(gbif_zip, path = input_dir)
+```
+
+```{r gbif-filteren}
+occ_filtered <- occ_raw %>%
+  mutate(
+    gbifID = as.character(gbifID),
+    occurrenceID = coalesce(na_if(as.character(occurrenceID), ""), gbifID),
+    speciesKey = as.character(speciesKey),
+    coordinateUncertaintyInMeters = as.numeric(coordinateUncertaintyInMeters)
+  ) %>%
+  distinct(occurrenceID, .keep_all = TRUE) %>%
+  filter(
+    !is.na(decimalLongitude),
+    !is.na(decimalLatitude),
+    is.na(occurrenceStatus) | occurrenceStatus != "ABSENT",
+    is.na(identificationVerificationStatus) |
+      !tolower(trimws(identificationVerificationStatus)) %in%
+        c("unverified", "not validated", "under validation"),
+    is.na(coordinateUncertaintyInMeters) | coordinateUncertaintyInMeters <= 100,
+    gbifID != "4430037392"  # Uitzondering uit de oorspronkelijke RadIUS-verwerking
+  )
+
+if ("issues" %in% names(occ_filtered)) {
+  occ_filtered <- occ_filtered %>%
+    filter(!str_detect(
+      coalesce(issues, ""),
+      "ZERO_COORDINATE|COORDINATE_OUT_OF_RANGE|COORDINATE_INVALID|COUNTRY_COORDINATE_MISMATCH"
+    ))
+}
+
+nrow(occ_filtered)
+```
+
+```{r vlaanderen-filteren}
+occ_flanders <- occ_filtered %>%
+  st_as_sf(
+    coords = c("decimalLongitude", "decimalLatitude"),
+    crs = 4326,
+    remove = FALSE
+  ) %>%
+  st_transform(st_crs(vlaanderen)) %>%
+  st_filter(vlaanderen) %>%
+  st_drop_geometry()
+
+nrow(occ_flanders)
+```
+
+```{r soorten-koppelen}
+# Koppeltabel aanmaken met één rij per COL-code.
+# De vier vermeldingen van Trachemys scripta worden samengevoegd tot één soort om dubbele waarnemingen bij de GBIF-koppeling te vermijden.
+species_lookup <- species_list_vmm %>%
+  filter(!is.na(col_code), col_code != "") %>%
+  mutate(
+    species = if_else(col_code == "C8JV7", "Trachemys scripta", species),
+    soort = if_else(col_code == "C8JV7", "lettersierschildpad", soort)
+  ) %>%
+  distinct(col_code, .keep_all = TRUE)
+
+occ_flanders <- occ_flanders %>%
+  select(-any_of(c("species", "soort", "groep", "EU_lijst"))) %>%
+  left_join(
+    species_lookup %>%
+      select(col_code, soort, species, groep),
+    by = c("speciesKey" = "col_code"),
+    relationship = "many-to-one"
+  )
+```
+
+
+```{r resultaten-opslaan}
+occ_flanders <- occ_flanders %>%
+  select(
+    any_of(c("gbifID", "occurrenceID", "year", "month", "day",
+             "stateProvince", "institutionCode", "eventID", "collectionCode",
+             "datasetName", "basisOfRecord", "identificationVerificationStatus")),
+    speciesKey, soort, species, groep,
+    decimalLongitude, decimalLatitude,
+    coordinateUncertaintyInMeters
+  )
+
+write_csv(occ_flanders, file.path(input_dir, "gbif_occ_flanders.csv"))
+
+species_in_flanders <- species_list_vmm %>%
+  filter(col_code %in% occ_flanders$speciesKey)
+
+species_not_in_flanders <- species_list_vmm %>%
+  filter(!col_code %in% occ_flanders$speciesKey)
+
+write_csv(species_in_flanders, file.path(input_dir, "species_in_flanders.csv"))
+write_csv(species_not_in_flanders, file.path(input_dir, "species_not_in_flanders.csv"))
+
+cat("Waarnemingen in Vlaanderen:", nrow(occ_flanders), "\n")
+cat("Soorten met waarnemingen:", nrow(species_in_flanders), "\n")
+cat("Soorten zonder waarnemingen:", nrow(species_not_in_flanders), "\n")
+```
+
+**drie soorten afwezig in Flanders (not_in_flanders)**  
+
+- Marisa cornuarietis en Elodea callitrichoides hebben geen records in de download;  
+- voor Hydrilla verticillata zijn 553 records gevonden, maar allemaal met status ABSENT en dus uitgesloten.  
+
+
+
+
+
+
