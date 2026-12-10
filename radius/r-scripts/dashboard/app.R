@@ -242,7 +242,7 @@ occ_flanders <- read.csv(paste0(url_input, "gbif_occ_flanders.csv")) %>%
 
 # Oude habitattoewijzing gebruiken als in 2026_10 nog geen aparte versie bestaat.
 # Zodra toewijzing_habitats.csv in input/2026_10 staat, wordt die automatisch gebruikt.
-url_habitats_main <- paste0(url_main, "radius/data/input/toewijzing_habitats.csv")
+url_habitats_main <- paste0(url_main, "radius/data/input/origineel/toewijzing_habitats.csv")
 url_habitats_update <- paste0(url_input, "toewijzing_habitats.csv")
 
 habitats <- if (data_versie == "origineel") {
