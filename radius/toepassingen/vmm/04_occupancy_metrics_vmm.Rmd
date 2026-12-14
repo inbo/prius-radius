@@ -140,6 +140,11 @@ overlap_tabel <- if (length(overlap_resultaten) > 0) {
 Voor soorten zonder positieve waarnemingen in de gebruikte GBIF-download is `of = 0` (geen gedetecteerde overlap), terwijl `in = NA` (geen soortbuffer om als noemer te gebruiken). Deze nulwaarden betekenen **geen bewezen afwezigheid**.
 
 ```{r metrics-berekenen}
+# Aantal Vlaamse waarnemingen per soort
+n_occ <- occ_sf %>%
+  st_drop_geometry() %>%
+  count(speciesKey, name = "n_waarnemingen_vlaanderen")
+
 vmm_metrics <- crossing(
   col_code = species_lookup$col_code,
   gebiedscode = gebieden$gebiedscode
