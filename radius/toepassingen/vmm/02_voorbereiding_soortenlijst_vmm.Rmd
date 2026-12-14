@@ -1,5 +1,9 @@
+---
+title: "VMM: voorbereiding soortenlijst"
+output: html_document
+---
 
-Inlezen van de door VMM aangeleverde ambitietabel en selecteren van de soorten die met een `x` aangeduid zijn voor RadIUS.
+Selectie van de door VMM voorgestelde soorten, aangevuld met negen soorten. De originele ambitietabel blijft ongewijzigd.
 
 ```{r setup, message=FALSE}
 library(readxl)
@@ -11,6 +15,10 @@ library(purrr)
 
 vmm_dir <- here("radius", "toepassingen", "vmm")
 input_dir <- file.path(vmm_dir, "data", "input")
+
+# Expliciete checklistKeys: voorkom verwarring tussen GBIF en COL.
+gbif_checklist <- "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+col_checklist <- "7ddf754f-d193-4cc9-b351-99906754a03b"
 ```
 
 ```{r soortenlijst-inlezen}
@@ -21,16 +29,58 @@ ambitietabel <- read_excel(
 ```
 
 ```{r soortenlijst-selecteren}
+# Alleen expliciete taxonomische equivalenten voor deze oefening.
+normaliseer_species <- function(x) {
+  x <- trimws(x)
+  case_when(
+    grepl("^Trachemys scripta( |$)", x, ignore.case = TRUE) ~ "Trachemys scripta",
+    tolower(x) == "astacus leptodactylus" ~ "Pontastacus leptodactylus",
+    tolower(x) == "orconectes virilis" ~ "Faxonius virilis",
+    tolower(x) == "neogobius kessleri" ~ "Ponticola kessleri",
+    tolower(x) == "bellamya chinensis" ~ "Cipangopaludina chinensis",
+    tolower(x) %in% c("salvinia × molesta", "salvinia x molesta", "salvinia ×molesta") ~ "Salvinia molesta",
+    TRUE ~ x
+  )
+}
+
 species_list_vmm <- ambitietabel %>%
   filter(tolower(trimws(`op te nemen RADIUS`)) == "x") %>%
   transmute(
-    groep = Soortgroep,
-    species = `Wetenschappelijke naam`,
-    soort = `Nederlandse naam`
+    groep = trimws(Soortgroep),
+    species = normaliseer_species(`Wetenschappelijke naam`),
+    soort = trimws(`Nederlandse naam`)
   ) %>%
+  mutate(soort = if_else(species == "Trachemys scripta", "lettersierschildpad", soort)) %>%
+  distinct()
+
+# Behoud de exacte schrijfwijze van de bestaande groepslabels.
+labels <- unique(species_list_vmm$groep)
+groep_dieren <- labels[tolower(labels) == "dieren"]
+groep_planten <- labels[tolower(labels) == "planten"]
+stopifnot(length(groep_dieren) == 1L, length(groep_planten) == 1L)
+
+extra_soorten <- tibble::tribble(
+  ~groep,        ~species,                    ~soort,
+  groep_dieren,  "Pontastacus leptodactylus", "Turkse rivierkreeft",
+  groep_dieren,  "Faxonius virilis",          "geknobbelde Amerikaanse rivierkreeft",
+  groep_dieren,  "Neogobius melanostomus",    "zwartbekgrondel",
+  groep_dieren,  "Ponticola kessleri",        "Kesslers grondel",
+  groep_dieren,  "Proterorhinus semilunaris", "marmergrondel",
+  groep_dieren,  "Tridentiger bifasciatus",   "shimofurigrondel",
+  groep_planten, "Vallisneria australis",     "Vallisneria australis",
+  groep_planten, "Salvinia molesta",          "grote vlotvaren",
+  groep_dieren,  "Cipangopaludina chinensis", "Chinese moerasslak"
+)
+
+# Extra soorten hebben voorrang als een soort al geselecteerd was.
+# Andere geselecteerde soorten blijven behouden, inclusief zoogdieren.
+species_list_vmm <- bind_rows(
+  extra_soorten,
+  species_list_vmm %>% anti_join(extra_soorten, by = "species")
+) %>%
   arrange(groep, soort)
 
-species_list_vmm
+stopifnot(!anyNA(species_list_vmm$species), !anyDuplicated(tolower(species_list_vmm$species)))
 ```
 
 ```{r unielijst-koppelen}
@@ -41,7 +91,7 @@ prius2 <- read_csv(
 
 prius_lookup <- prius2 %>%
   transmute(
-    species_match = tolower(trimws(GBIF_canonicalName)),
+    species_match = tolower(normaliseer_species(GBIF_canonicalName)),
     soort_match = tolower(trimws(soort)),
     EU_lijst = coalesce(as.integer(reg), 0L),
     gbif_code = GBIF_code
@@ -49,21 +99,18 @@ prius_lookup <- prius2 %>%
 
 species_list_vmm <- species_list_vmm %>%
   mutate(
-    species_match = tolower(trimws(if_else(
-      grepl("^Trachemys scripta ", species),
-      "Trachemys scripta", species
-    ))),
+    species_match = tolower(species),
     soort_match = tolower(trimws(soort))
   ) %>%
   left_join(
     prius_lookup %>%
-      select(species_match, EU_sci = EU_lijst, GBIF_sci = gbif_code),
-    by = "species_match"
+      select(species_match, EU_sci = EU_lijst, GBIF_sci = gbif_code) %>% distinct(),
+    by = "species_match", na_matches = "never", relationship = "many-to-one"
   ) %>%
   left_join(
     prius_lookup %>%
-      select(soort_match, EU_nl = EU_lijst, GBIF_nl = gbif_code),
-    by = "soort_match"
+      select(soort_match, EU_nl = EU_lijst, GBIF_nl = gbif_code) %>% distinct(),
+    by = "soort_match", na_matches = "never", relationship = "many-to-one"
   ) %>%
   transmute(
     groep,
@@ -72,45 +119,181 @@ species_list_vmm <- species_list_vmm %>%
     EU_lijst = coalesce(EU_sci, EU_nl),
     gbif_code = coalesce(GBIF_sci, GBIF_nl)
   )
-
-species_list_vmm
 ```
 
 ```{r link-species-to-gbif-col-keys}
-# COL-code ophalen via bestaande GBIF-code
+# Voor soorten zonder PrIUS-code: zoek een exacte taxonomische match.
+zoek_taxoncode <- function(naam, checklist) {
+  namen <- if (identical(naam, "Salvinia molesta")) {
+    c(naam, "Salvinia × molesta")
+  } else if (identical(naam, "Elodea canadensis")) {
+    c("Elodea canadensis Michx.", naam)
+  } else naam
+
+  for (n in namen) {
+    result <- tryCatch(
+      name_backbone(name = n, checklistKey = checklist, strict = TRUE),
+      error = function(e) {
+        warning(sprintf("Taxonmatching mislukt voor %s (%s): %s",
+                        n, checklist, conditionMessage(e)), call. = FALSE)
+        NULL
+      }
+    )
+    if (is.null(result) || nrow(result) == 0L ||
+        !identical(result$matchType[1], "EXACT")) next
+
+    # Gebruik bij een synoniem de geaccepteerde taxonkey indien beschikbaar.
+    key <- pluck(result, "acceptedUsageKey", 1, .default = NA_character_)
+    if (is.na(key) || !nzchar(as.character(key))) {
+      key <- pluck(result, "usageKey", 1, .default = NA_character_)
+    }
+    if (!is.na(key) && nzchar(as.character(key))) return(as.character(key))
+  }
+  NA_character_
+}
+
+# Expliciet gecontroleerde uitzondering: Elodea canadensis Michx.
+# GBIF Backbone: https://www.gbif.org/species/2865448
+# COL XR: https://www.gbif.org/taxon/39C7P
+# Niet op de Unielijst (wel Elodea nuttallii):
+# https://eur-lex.europa.eu/eli/reg_impl/2016/1141/2025-08-07/eng
 species_list_vmm <- species_list_vmm %>%
   mutate(
-    gbif_code = as.character(gbif_code),
-    col_code = map_chr(gbif_code, function(code) {
-
-      if (is.na(code) || !grepl("^[0-9]+$", code)) return(NA_character_)
-
-      result <- tryCatch(gbif_to_col(code), error = function(e) NULL)
-
-      pluck(result, "usage", "key", .default = NA_character_)
-    })
+    gbif_code = if_else(species == "Elodea canadensis",
+                        "2865448", as.character(gbif_code)),
+    EU_lijst = if_else(species == "Elodea canadensis", 0L, EU_lijst)
   )
 
-# Voor ontbrekende COL-codes zoeken op wetenschappelijke naam
-missing <- which(is.na(species_list_vmm$col_code))
-
-species_list_vmm$col_code[missing] <- map_chr(
-  species_list_vmm$species[missing],
-  function(naam) {
-
-    if (is.na(naam) || !nzchar(naam)) return(NA_character_)
-
-    result <- tryCatch(name_backbone(name = naam), error = function(e) NULL)
-
-    if (is.null(result) || nrow(result) == 0 ||
-        !"usageKey" %in% names(result) ||
-        !identical(result$matchType[1], "EXACT")) {
-      return(NA_character_)
-    }
-
-    as.character(result$usageKey[1])
-  }
+missing <- which(is.na(species_list_vmm$gbif_code) | !grepl("^[0-9]+$", species_list_vmm$gbif_code))
+species_list_vmm$gbif_code[missing] <- map_chr(
+  species_list_vmm$species[missing], zoek_taxoncode, checklist = gbif_checklist
 )
+
+# COL-code ophalen via bestaande GBIF-code.
+species_list_vmm <- species_list_vmm %>%
+  mutate(col_code = map_chr(gbif_code, function(code) {
+    if (is.na(code) || !grepl("^[0-9]+$", code)) return(NA_character_)
+    result <- tryCatch(gbif_to_col(code), error = function(e) NULL)
+    as.character(pluck(result, "usage", "key", .default = NA_character_))
+  })) %>%
+  mutate(col_code = if_else(species == "Elodea canadensis",
+                            "39C7P", col_code))
+
+# Voor ontbrekende COL-codes zoeken op wetenschappelijke naam.
+missing <- which(is.na(species_list_vmm$col_code) | !nzchar(species_list_vmm$col_code))
+species_list_vmm$col_code[missing] <- map_chr(
+  species_list_vmm$species[missing], zoek_taxoncode, checklist = col_checklist
+)
+```
+
+```{r nederlandse-namen}
+# Nederlandse soortnamen in kleine letters, met geografische adjectieven
+# en expliciete eigennamen als uitzondering.
+# Vul deze lijst aan als de controle hieronder andere eigennamen toont.
+hoofdletter_woorden <- c(
+  "Amerikaanse", "Afrikaanse", "Aziatische", "Europese", "Australische",
+  "Belgische", "Nederlandse", "Vlaamse", "Britse", "Engelse", "Franse",
+  "Duitse", "Spaanse", "Italiaanse", "Portugese", "Griekse", "Turkse",
+  "Chinese", "Japanse", "Koreaanse", "Indische", "Indiase", "Canadese",
+  "Mexicaanse", "Braziliaanse", "Argentijnse", "Chileense", "Peruaanse",
+  "Russische", "Siberische", "Kaukasische", "Pontische", "Kaspische",
+  "Balkanische", "Kaukasisch", "Kaapse", "Egyptische", "Libanese",
+  "Himalayaanse", "Nieuw-Zeelandse", "Noord-Amerikaanse", "Zuid-Amerikaanse",
+  "Midden-Amerikaanse", "Oost-Aziatische", "Zuid-Aziatische", "Zuidoost-Aziatische",
+  "Noord-Aziatische", "West-Aziatische", "Zuid-Afrikaanse", "Noord-Afrikaanse",
+  "West-Afrikaanse", "Oost-Afrikaanse", "Kesslers", "Pallas'"
+)
+
+standaardiseer_nl <- function(x) {
+  x <- tolower(trimws(gsub("[[:space:]]+", " ", x)))
+  for (woord in hoofdletter_woorden) {
+    patroon <- paste0("(?<![[:alpha:]-])", tolower(woord), "(?![[:alpha:]-])")
+    x <- gsub(patroon, woord, x, perl = TRUE)
+  }
+  x
+}
+
+# Bewuste naamkeuzes per taxon. Uitbreidbaar na de GBIF-controle.
+naamcorrecties <- bind_rows(
+  extra_soorten %>% select(species, soort),
+  tibble::tribble(
+    ~species, ~soort,
+    "Trachemys scripta", "lettersierschildpad",
+    "Sciurus carolinensis", "grijze eekhoorn",
+    "Sciurus niger", "Amerikaanse voseekhoorn",
+    "Procyon lotor", "wasbeer",
+    "Myocastor coypus", "beverrat",
+    "Elodea canadensis", "brede waterpest",
+    "Lithobates catesbeianus", "Amerikaanse stierkikker",
+    "Rana catesbeiana", "Amerikaanse stierkikker"
+  )
+)
+
+species_list_vmm <- species_list_vmm %>%
+  rename(soort_origineel = soort) %>%
+  left_join(rename(naamcorrecties, soort_correctie = soort), by = "species") %>%
+  mutate(soort = case_when(
+    !is.na(soort_correctie) ~ soort_correctie,
+    is.na(soort_origineel) | !nzchar(soort_origineel) ~ species,
+    tolower(soort_origineel) == tolower(species) ~ species,
+    TRUE ~ standaardiseer_nl(soort_origineel)
+  ))
+
+# Controleer beschikbare Nederlandse namen in de legacy GBIF Backbone.
+# Gebruik GBIF als referentie, niet als automatische overschrijving:
+# verschillende databronnen hanteren soms verschillende namen en hoofdletters.
+haal_gbif_namen <- function(code) {
+  if (is.na(code) || !grepl("^[0-9]+$", code)) return(NA_character_)
+  result <- tryCatch(
+    suppressWarnings(name_usage(key = code, data = "vernacularNames", limit = 1000)),
+    error = function(e) NULL
+  )
+  namen <- result$data
+  if (is.null(namen) || !all(c("language", "vernacularName") %in% names(namen))) {
+    return(NA_character_)
+  }
+  nl <- namen$vernacularName[tolower(namen$language) %in% c("nl", "nld", "dut", "dutch", "nl-be", "nl-nl")]
+  nl <- sort(unique(nl[!is.na(nl) & nzchar(nl)]))
+  if (!length(nl)) return(NA_character_)
+  paste(nl, collapse = " | ")
+}
+
+namencontrole <- species_list_vmm %>%
+  mutate(gbif_namen = map_chr(gbif_code, haal_gbif_namen)) %>%
+  select(species, soort_origineel, soort, gbif_namen) %>%
+  arrange(soort)
+
+print(namencontrole, n = Inf, width = Inf)
+
+species_list_vmm <- species_list_vmm %>%
+  select(groep, species, soort, EU_lijst, gbif_code, col_code) %>%
+  arrange(groep, soort)
+```
+
+```{r controle}
+# Controleer extra soorten en eventuele ontbrekende koppelingen.
+species_list_vmm %>% semi_join(extra_soorten, by = "species") %>% print(n = Inf)
+
+ontbrekende_koppelingen <- species_list_vmm %>%
+  filter(is.na(EU_lijst) | is.na(gbif_code) | is.na(col_code) | !nzchar(col_code))
+print(ontbrekende_koppelingen, n = Inf)
+
+# NA bij EU_lijst betekent onbekend, niet automatisch 0.
+if (anyNA(species_list_vmm$EU_lijst)) {
+  warning("Controleer de Unielijststatus van niet aan PrIUS gekoppelde soorten.")
+}
+
+# Voorkom verlies van taxa of dubbel getelde soorten in de volgende scripts.
+stopifnot(
+  all(extra_soorten$species %in% species_list_vmm$species),
+  !anyNA(species_list_vmm$gbif_code),
+  all(grepl("^[0-9]+$", species_list_vmm$gbif_code)),
+  !anyNA(species_list_vmm$col_code),
+  all(nzchar(species_list_vmm$col_code)),
+  !anyDuplicated(species_list_vmm$col_code)
+)
+
+cat("Aantal soorten:", nrow(species_list_vmm), "\n")
 ```
 
 ```{r opslaan-vmm-soortenlijst}
@@ -119,5 +302,3 @@ write_csv(
   file.path(input_dir, "radius_species_list_vmm.csv")
 )
 ```
-
-
