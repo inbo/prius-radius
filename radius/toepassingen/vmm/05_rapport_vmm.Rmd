@@ -46,6 +46,28 @@ stopifnot(
   all(c("groep", "soort", "species", "EU_lijst", "col_code", "gbif_code") %in% names(species_list_vmm)),
   !anyDuplicated(vmm_metrics[c("col_code", "gebiedscode")])
 )
+
+# Gebruik altijd de definitieve namen uit script 02, ook wanneer de
+# indicatoren nog uit een eerder berekende resultatentabel komen.
+stopifnot(
+  !anyNA(species_list_vmm$col_code),
+  all(nzchar(species_list_vmm$col_code)),
+  !anyDuplicated(species_list_vmm$col_code),
+  !anyNA(species_list_vmm$soort),
+  all(nzchar(trimws(species_list_vmm$soort)))
+)
+
+# Een gewijzigde soortenselectie vereist nieuwe verspreidingsgegevens en
+# berekeningen. Stop liever dan soorten stilzwijgend weg te laten.
+if (!setequal(vmm_metrics$col_code, species_list_vmm$col_code)) {
+  stop("De soortenlijst en de berekende resultaten bevatten verschillende COL-codes. ",
+       "Voer scripts 03 en 04 opnieuw uit voor de actuele soortenlijst.")
+}
+
+naam_index <- match(vmm_metrics$col_code, species_list_vmm$col_code)
+vmm_metrics$soort <- species_list_vmm$soort[naam_index]
+vmm_metrics$species <- species_list_vmm$species[naam_index]
+
 totalen <- vmm_metrics %>% filter(niveau == "totaal")
 bekkens <- vmm_metrics %>% filter(niveau == "bekken")
 soorten <- vmm_metrics %>% distinct(col_code, soort, species)
@@ -286,11 +308,11 @@ const data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob($('dataset')
 const rec=data.results, totals=rec.filter(r=>r.niveau==='totaal'), br=rec.filter(r=>r.niveau==='bekken'), meta=new Map();
 for(const r of data.species||[]){const c=String(r.col_code);if(!meta.has(c)||r.species==='Trachemys scripta')meta.set(c,r)}
 const nl=(a,b)=>String(a).localeCompare(String(b),'nl',{sensitivity:'base'}), clean=s=>String(s??'').replace(/\s+/g,' ').trim();
-for(const r of rec){r.col_code=String(r.col_code);r.gebiedscode=String(r.gebiedscode);r.soort=clean(r.soort);r.species=clean(r.species||meta.get(r.col_code)?.species);r.groep=clean(r.groep||meta.get(r.col_code)?.groep)||'Onbekend';if(r.col_code==='C8JV7')r.species='Trachemys scripta'}
+for(const r of rec){r.col_code=String(r.col_code);r.gebiedscode=String(r.gebiedscode);r.soort=clean(r.soort);r.species=clean(r.species);r.groep=clean(r.groep||meta.get(r.col_code)?.groep)||'Onbekend'}
 const species=totals.slice().sort((a,b)=>nl(a.soort,b.soort)), speciesBy=new Map(species.map(r=>[r.col_code,r]));const areas=[['VMM','Volledige VMM-zone'],...[...new Map(br.map(r=>[r.gebiedscode,r.gebied])).entries()].sort((a,b)=>nl(a[1],b[1]))];const names=new Map(areas);const rowsBy=new Map(rec.map(r=>[r.gebiedscode+'|'+r.col_code,r]));const groups=[...new Set(species.map(r=>r.groep))].sort(nl);
 const val=x=>x==null||x===''?NaN:Number(x), num=(x,d=2)=>Number.isFinite(val(x))?val(x).toLocaleString('nl-BE',{maximumFractionDigits:d}):'Geen data', pct=x=>!Number.isFinite(val(x))?'Geen data':val(x)>0&&val(x)<.0001?'< 0,01%':num(val(x)*100,2)+'%', ha=x=>!Number.isFinite(val(x))?'Geen data':val(x)>0&&val(x)<100?'< 0,01 ha':num(val(x)/1e4,2)+' ha';
 const desc={of:'Bezetting',in:'Gebondenheid'}, fmt=(r,k)=>pct(r?.[k]);const opts=(id,items)=>{$(id).innerHTML=items.map(([v,n])=>`<option value="${esc(v)}">${esc(n)}</option>`).join('')};opts('area',areas.map(([id,n])=>[id,id==='VMM'?'Volledige VMM-waterloopzone':n]));opts('group',[['','Alle soortgroepen'],...groups.map(g=>[g,g[0].toUpperCase()+g.slice(1)])]);// Compacte soortkeuze: gegroepeerd, alfabetisch, wetenschappelijke naam als terugval.
-const speciesOptionName=r=>{const name=clean(r.soort);return !name||/^geen Nederlandse naam$/i.test(name)?(r.species||name):name.charAt(0).toLocaleUpperCase('nl-BE')+name.slice(1)};
+const speciesOptionName=r=>{const name=clean(r.soort);return !name||/^geen Nederlandse naam$/i.test(name)?(r.species||name):name};
 $('species').innerHTML=groups.map(g=>`<optgroup label="${esc(g.charAt(0).toLocaleUpperCase('nl-BE')+g.slice(1))}">${species.filter(r=>r.groep===g).sort((a,b)=>nl(speciesOptionName(a),speciesOptionName(b))).map(r=>`<option value="${esc(r.col_code)}" title="${esc(r.species)}">${esc(speciesOptionName(r))}</option>`).join('')}</optgroup>`).join('');
 
 // De bestaande select blijft de bron voor de soortcode en de bestaande change-handler.

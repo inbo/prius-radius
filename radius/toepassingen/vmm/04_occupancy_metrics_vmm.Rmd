@@ -43,19 +43,18 @@ waterlopen_bekken <- st_read(
 
 ## 1. Soorten en beheerzones voorbereiden
 
-De vier vermeldingen van *Trachemys scripta* delen dezelfde COL-code (`C8JV7`). Voor de berekeningen nemen we deze op als één soort: lettersierschildpad. De oorspronkelijke VMM-soortenlijst blijft ongewijzigd.
+De definitieve soortenlijst uit script 02 is de enige bron voor de wetenschappelijke en Nederlandse soortnamen. *Trachemys scripta* is daar al samengevoegd op soortniveau. De namen worden ongewijzigd overgenomen.
 
 ```{r soorten-en-gebieden}
-species_lookup <- species_list_vmm %>%
-  filter(!is.na(col_code), col_code != "") %>%
-  mutate(
-    species = if_else(col_code == "C8JV7", "Trachemys scripta", species),
-    soort = if_else(col_code == "C8JV7", "lettersierschildpad", soort)
-  ) %>%
-  distinct(col_code, .keep_all = TRUE) %>%
-  select(col_code, species, soort, groep, EU_lijst)
+# Controleer de definitieve soortenlijst; corrigeer eventuele problemen in script 02.
+if (anyNA(species_list_vmm$col_code) || any(!nzchar(species_list_vmm$col_code)) ||
+    anyDuplicated(species_list_vmm$col_code) ||
+    anyNA(species_list_vmm$soort) || any(!nzchar(trimws(species_list_vmm$soort)))) {
+  stop("De soortenlijst bevat ontbrekende namen of ontbrekende/dubbele COL-codes. Controleer script 02.")
+}
 
-stopifnot(!anyDuplicated(species_lookup$col_code))
+species_lookup <- species_list_vmm %>%
+  select(col_code, species, soort, groep, EU_lijst)
 
 # Eén polygoon voor de volledige aangeleverde VMM-zone
 vmm_totaal <- st_sf(
