@@ -16,8 +16,13 @@ library(purrr)
 vmm_dir <- here("radius", "toepassingen", "vmm")
 input_dir <- file.path(vmm_dir, "data", "input")
 
-# Expliciete checklistKeys: voorkom verwarring tussen GBIF en COL.
+# Taxonomische referentielijsten van GBIF
+# https://docs.ropensci.org/rgbif/articles/col_migration_guide.html
+
+# GBIF Backbone Taxonomy (legacy)
 gbif_checklist <- "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+
+# Catalogue of Life Extended Release (COL XR)
 col_checklist <- "7ddf754f-d193-4cc9-b351-99906754a03b"
 ```
 
@@ -225,7 +230,8 @@ naamcorrecties <- bind_rows(
     "Myocastor coypus", "beverrat",
     "Elodea canadensis", "brede waterpest",
     "Lithobates catesbeianus", "Amerikaanse stierkikker",
-    "Rana catesbeiana", "Amerikaanse stierkikker"
+    "Rana catesbeiana", "Amerikaanse stierkikker",
+    "Salvinia auriculata", "Salvinia auriculata"
   )
 )
 
@@ -268,6 +274,41 @@ print(namencontrole, n = Inf, width = Inf)
 species_list_vmm <- species_list_vmm %>%
   select(groep, species, soort, EU_lijst, gbif_code, col_code) %>%
   arrange(groep, soort)
+```
+
+```{r unielijststatus checken}
+# Unielijststatus aanvullen voor soorten zonder PrIUS-koppeling.
+# Bron: https://www.iasregulation.be/nl/5/
+# Actualisatie 2025: https://eur-lex.europa.eu/eli/reg_impl/2025/1422/oj
+
+niet_unielijst <- c(
+  "Umbra pygmaea",
+  "Sinanodonta woodiana",
+  "Ponticola kessleri",
+  "Ameiurus nebulosus",
+  "Pimephales promelas",
+  "Pseudemys nelsoni",
+  "Pseudemys concinna",
+  "Proterorhinus semilunaris",
+  "Pelophylax ridibundus",
+  "Tridentiger bifasciatus",
+  "Graptemys pseudogeographica",
+  "Neogobius melanostomus",
+  "Sagittaria latifolia",
+  "Salvinia auriculata",
+  "Hydrilla verticillata",
+  "Elodea callitrichoides",
+  "Vallisneria spiralis"
+)
+
+species_list_vmm <- species_list_vmm %>%
+  mutate(
+    EU_lijst = case_when(
+      species == "Reynoutria x bohemica" ~ 5L,
+      species %in% niet_unielijst ~ 0L,
+      TRUE ~ EU_lijst
+    )
+  )
 ```
 
 ```{r controle}
