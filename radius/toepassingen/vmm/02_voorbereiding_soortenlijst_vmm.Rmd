@@ -206,7 +206,7 @@ hoofdletter_woorden <- c(
   "Himalayaanse", "Nieuw-Zeelandse", "Noord-Amerikaanse", "Zuid-Amerikaanse",
   "Midden-Amerikaanse", "Oost-Aziatische", "Zuid-Aziatische", "Zuidoost-Aziatische",
   "Noord-Aziatische", "West-Aziatische", "Zuid-Afrikaanse", "Noord-Afrikaanse",
-  "West-Afrikaanse", "Oost-Afrikaanse", "Kesslers", "Pallas'"
+  "West-Afrikaanse", "Oost-Afrikaanse", "Kesslers", "Pallas'", "Californische", "Florida", "Afghaanse", "Japans", "Sachalinse", "Japans", "Boheemse", "Leids"
 )
 
 standaardiseer_nl <- function(x) {
