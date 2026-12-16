@@ -75,20 +75,30 @@ bekkens <- st_sf(
 # Volledige VMM-zone en bekkens combineren
 gebieden <- bind_rows(vmm_totaal, bekkens) %>%
   mutate(gebied_m2 = as.numeric(st_area(.)))
+
+# Elk gebied heeft een unieke code en een positieve oppervlakte.
+stopifnot(
+  !anyNA(gebieden$gebiedscode),
+  !anyDuplicated(gebieden$gebiedscode),
+  all(is.finite(gebieden$gebied_m2) & gebieden$gebied_m2 > 0)
+)
 ```
 
 ```{r waarnemingen-voorbereiden}
+# Alle waarnemingen behoren tot de definitieve soortenlijst.
+stopifnot(all(occ_flanders$speciesKey %in% species_lookup$col_code))
+
 occ_sf <- occ_flanders %>%
   st_as_sf(
     coords = c("decimalLongitude", "decimalLatitude"),
     crs = 4326
   ) %>%
-  st_transform(31370)
+  st_transform(crs_analyse)
 ```
 
 ## 2. Ruimtelijke overlap berekenen
 
-Voor iedere soort nemen we de **unie van de 100 m buffers** rond alle Vlaamse waarnemingen. De oppervlakte daarvan vormt de noemer van `in`. Daarna berekenen we de overlap met de volledige VMM-zone en ieder bekken.
+Voor iedere soort nemen we het **totale oppervlak van de 100 m buffers** rond alle weerhouden Vlaamse waarnemingen sinds 2015. De buffers hebben een vaste straal, onafhankelijk van de individuele locatieonzekerheid, en worden niet geknipt op de Vlaamse grens. De oppervlakte van dit totale oppervlak vormt de noemer van `in`. Daarna berekenen we de overlap met de volledige VMM-zone en ieder bekken.
 
 ```{r overlap-berekenen, warning=FALSE}
 overlap_resultaten <- list()
@@ -133,8 +143,8 @@ overlap_tabel <- if (length(overlap_resultaten) > 0) {
 
 ## 3. Metrics berekenen
 
-* `of = overlap_m2 / gebied_m2`: aandeel van de **VMM-zone** of van het **bekken** dat overlapt met de soortbuffer.
-* `in = overlap_m2 / soortbuffer_m2`: aandeel van de **volledige Vlaamse soortbuffer** dat in de VMM-zone of in het bekken ligt.
+* `of = overlap_m2 / gebied_m2`: aandeel van de **gebufferde waterloopoppervlakte** in de volledige VMM-zone of binnen het betreffende bekken dat overlapt met de soortbuffer.
+* `in = overlap_m2 / soortbuffer_m2`: aandeel van de **volledige bufferoppervlakte rond de Vlaamse waarnemingen** dat overlapt met de gebufferde waterlopen in de volledige VMM-zone of binnen het betreffende bekken.
 
 Voor soorten zonder positieve waarnemingen in de gebruikte GBIF-download is `of = 0` (geen gedetecteerde overlap), terwijl `in = NA` (geen soortbuffer om als noemer te gebruiken). Deze nulwaarden betekenen **geen bewezen afwezigheid**.
 
@@ -177,7 +187,7 @@ vmm_metrics %>%
   head(15)
 ```
 
-## 5. Controles en output
+## 4. Controles en output
 
 De 11 bekkens vormen samen ongeveer 98,91% van de oorspronkelijke VMM-zone. De som van hun overlappen kan dus iets kleiner zijn dan de overlap met de volledige VMM-zone.
 
@@ -196,6 +206,15 @@ controle <- vmm_metrics %>%
 # Bekkenoverlap mag niet groter zijn dan de overlap met de volledige VMM-zone
 stopifnot(all(controle$som_bekkens_m2 <= controle$vmm_totaal_m2 + 1))
 stopifnot(all(vmm_metrics$`of` >= -1e-8 & vmm_metrics$`of` <= 1 + 1e-8))
+
+# Controleer volledigheid van de resultatentabel en de in-metric.
+stopifnot(
+  nrow(vmm_metrics) == nrow(species_lookup) * nrow(gebieden),
+  all(is.na(vmm_metrics$`in`) |
+        between(vmm_metrics$`in`, -1e-8, 1 + 1e-8)),
+  all(is.na(vmm_metrics$`in`) ==
+        (vmm_metrics$n_waarnemingen_vlaanderen == 0))
+)
 
 # Volledige tabel met beide metrics als aparte kolommen
 write_csv(vmm_metrics, file.path(output_dir, "vmm_occupancy_metrics.csv"))
