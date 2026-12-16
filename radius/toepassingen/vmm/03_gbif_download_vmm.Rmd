@@ -3,6 +3,10 @@ GBIF-download opstarten voor de geselecteerde VMM-soorten, op basis van de COL-c
 
 De GBIF-aanvraag wordt beperkt tot **België**. De selectie van waarnemingen **binnen Vlaanderen** gebeurt na het downloaden aan de hand van de Vlaamse grenslaag, zoals in de RadIUS-verwerking.
 
+**Actualisatie 16/12/2026.** GBIF gebruikt sinds 2026 de Catalogue of Life Extended Release (COL XR) als standaardtaxonomie in onder meer recente versies van `rgbif`. De taxonomie wordt expliciet vastgelegd voor zowel de selectie van taxa als de downloadoutput. In november 2026 wijzigde GBIF ook de terminologie van `occurrenceStatus`: `PRESENT` en `ABSENT` werden `DETECTED` en `NOT_DETECTED`. We behouden uitsluitend positieve detecties, met ondersteuning voor oudere downloads. De overige kwaliteitscriteria blijven gebaseerd op RadIUS, met een uitgebreidere selectie van expliciet ongevalideerde records en ontdubbeling na de filters, per dataset.
+
+**Documentatie:** [GBIF release notes](https://www.gbif.org/release-notes), [GBIF migratie naar COL XR](https://data-blog.gbif.org/post/catalogue-of-life-taxonomic-backbone/), [GBIF download API](https://techdocs.gbif.org/en/data-use/api-downloads), [downloadvelden](https://techdocs.gbif.org/en/data-use/download-formats), [kwaliteitsvlaggen](https://techdocs.gbif.org/en/data-use/occurrence-issues-and-flags), [Darwin Core termen](https://rs.tdwg.org/dwc/terms.htm) en [rgbif migratiegids](https://docs.ropensci.org/rgbif/articles/col_migration_guide.html).
+
 ```{r setup, message=FALSE}
 library(here)
 library(readr)
@@ -11,6 +15,7 @@ library(rgbif)
 library(sf)
 
 input_dir <- here("radius", "toepassingen", "vmm", "data", "input")
+col_checklist <- "7ddf754f-d193-4cc9-b351-99906754a03b"
 ```
 
 ```{r soortenlijst}
@@ -24,63 +29,102 @@ vlaanderen <- st_read(
   quiet = TRUE
 )
 
-col_keys <- species_list_vmm %>%
-  filter(!is.na(col_code), col_code != "") %>%
-  pull(col_code) %>%
-  unique()
+# Geen ontbrekende, dubbele of legacy numerieke codes toelaten.
+col_keys <- species_list_vmm$col_code
+stopifnot(
+  length(col_keys) > 0L,
+  all(!is.na(col_keys) & nzchar(trimws(col_keys))),
+  !anyDuplicated(col_keys),
+  !any(grepl("^[0-9]+$", col_keys))
+)
 
 length(col_keys)
 ```
 
 ```{r gbif-download}
+# Alleen uitvoeren wanneer een nieuwe download nodig is (rgbif >= 3.9.0).
 # gbif_download <- occ_download(
-#   pred_in("taxonKey", col_keys),
+#   pred_in("taxonKey", col_keys, checklistKey = col_checklist),
 #   pred("country", "BE"),
 #   pred_gte("year", 2015),
 #   pred("hasCoordinate", TRUE),
 #   pred("hasGeospatialIssue", FALSE),
-#   checklistKey = "7ddf754f-d193-4cc9-b351-99906754a03b",
+#   checklistKey = col_checklist,
 #   format = "DWCA",
 #   user = rstudioapi::askForPassword("GBIF username"),
 #   pwd = rstudioapi::askForPassword("GBIF password"),
 #   email = rstudioapi::askForPassword("Email address for notification")
 # )
 
-download_key <- "0000170-261214114630708" # download 14/12/2026
+# GBIF-download aangevraagd op 14/12/2026
+# https://doi.org/10.15468/dl.g5q9bb
+download_key <- "0000170-261214114630708"
 ```
 
 ```{r get-occ-data}
-#gbif_zip <- occ_download_get(download_key, path = input_dir)
-occ_raw <- occ_download_import(gbif_zip, path = input_dir)
+# Hergebruik de lokale DWCA; zo blijven de brongegevens ongewijzigd.
+# Indien de ZIP nog ontbreekt: occ_download_get(download_key, path = input_dir)
+occ_raw <- occ_download_import(
+  key = download_key,
+  path = input_dir
+)
 ```
 
 ```{r gbif-filteren}
+# Controle op onverwachte wijzigingen in de gecontroleerde aanwezigheidsstatus.
+# Bron: GBIF release notes (november 2026) en OccurrenceStatus API vocabulary:
+# https://gbif.github.io/gbif-api/apidocs/org/gbif/api/vocabulary/OccurrenceStatus.html
+stopifnot(
+  "occurrenceStatus" %in% names(occ_raw),
+  all(occ_raw$occurrenceStatus %in%
+        c("PRESENT", "ABSENT", "DETECTED", "NOT_DETECTED"))
+)
+
+# Verifieer de belangrijkste downloadcriteria ook in het lokale bestand.
+stopifnot(
+  nrow(occ_raw) > 0L,
+  "countryCode" %in% names(occ_raw),
+  "year" %in% names(occ_raw),
+  all(occ_raw$countryCode == "BE"),
+  all(occ_raw$year >= 2015),
+  # In DWCA is de kolomnaam meervoud, anders dan de downloadpredicate.
+  "hasGeospatialIssues" %in% names(occ_raw),
+  all(tolower(as.character(occ_raw$hasGeospatialIssues)) %in% c("false", "0"))
+)
+
 occ_filtered <- occ_raw %>%
   mutate(
     gbifID = as.character(gbifID),
-    occurrenceID = coalesce(na_if(as.character(occurrenceID), ""), gbifID),
+    occurrenceID = coalesce(na_if(trimws(as.character(occurrenceID)), ""), gbifID),
     speciesKey = as.character(speciesKey),
-    coordinateUncertaintyInMeters = as.numeric(coordinateUncertaintyInMeters)
+    coordinateUncertaintyInMeters = as.numeric(coordinateUncertaintyInMeters),
+    # Darwin Core: 0 m is geen geldige onzekerheid; behandel als onbekend.
+    coordinateUncertaintyInMeters = na_if(coordinateUncertaintyInMeters, 0)
   ) %>%
-  distinct(occurrenceID, .keep_all = TRUE) %>%
   filter(
-    !is.na(decimalLongitude),
-    !is.na(decimalLatitude),
-    is.na(occurrenceStatus) | occurrenceStatus != "ABSENT",
-    is.na(identificationVerificationStatus) |
-      !tolower(trimws(identificationVerificationStatus)) %in%
-        c("unverified", "not validated", "under validation"),
-    is.na(coordinateUncertaintyInMeters) | coordinateUncertaintyInMeters <= 100,
-    gbifID != "4430037392"  # Uitzondering uit de oorspronkelijke RadIUS-verwerking
+    # Enkel positieve detecties (oude en nieuwe GBIF-terminologie).
+    occurrenceStatus %in% c("PRESENT", "DETECTED"),
+    # Geldige WGS84-coördinaten.
+    between(decimalLongitude, -180, 180),
+    between(decimalLatitude, -90, 90),
+    !(decimalLongitude == 0 & decimalLatitude == 0),
+    # Vrij tekstveld van de dataleverancier; geen universele GBIF-validatieschaal.
+    # Sluit expliciet ongevalideerde of nog te bevestigen records uit.
+    # Lege, onbekende en niet eenduidig interpreteerbare statussen blijven behouden.
+    !tolower(trimws(identificationVerificationStatus)) %in%
+      c("unverified", "not verified", "not validated",
+        "under validation", "to be confirmed"),
+    # RadIUS: maximaal 100 m of onbekend; negatieve waarden zijn ongeldig.
+    is.na(coordinateUncertaintyInMeters) |
+      between(coordinateUncertaintyInMeters, 0, 100),
+    gbifID != "4430037392"  # Uitzondering uit oorspronkelijke RadIUS-verwerking; reden nog te documenteren.
   )
 
-if ("issues" %in% names(occ_filtered)) {
-  occ_filtered <- occ_filtered %>%
-    filter(!str_detect(
-      coalesce(issues, ""),
-      "ZERO_COORDINATE|COORDINATE_OUT_OF_RANGE|COORDINATE_INVALID|COUNTRY_COORDINATE_MISMATCH"
-    ))
-}
+occ_filtered <- occ_filtered %>%
+  filter(!stringr::str_detect(
+    coalesce(issue, ""),
+    "ZERO_COORDINATE|COORDINATE_OUT_OF_RANGE|COORDINATE_INVALID|COUNTRY_COORDINATE_MISMATCH"
+  ))
 
 nrow(occ_filtered)
 ```
@@ -94,37 +138,37 @@ occ_flanders <- occ_filtered %>%
   ) %>%
   st_transform(st_crs(vlaanderen)) %>%
   st_filter(vlaanderen) %>%
-  st_drop_geometry()
+  st_drop_geometry() %>%
+  distinct(datasetKey, occurrenceID, .keep_all = TRUE) %>%
+  distinct(gbifID, .keep_all = TRUE)
 
 nrow(occ_flanders)
 ```
 
 ```{r soorten-koppelen}
-# Koppeltabel aanmaken met één rij per COL-code.
-# De vier vermeldingen van Trachemys scripta worden samengevoegd tot één soort om dubbele waarnemingen bij de GBIF-koppeling te vermijden.
 species_lookup <- species_list_vmm %>%
-  filter(!is.na(col_code), col_code != "") %>%
-  mutate(
-    species = if_else(col_code == "C8JV7", "Trachemys scripta", species),
-    soort = if_else(col_code == "C8JV7", "lettersierschildpad", soort)
-  ) %>%
-  distinct(col_code, .keep_all = TRUE)
+  select(col_code, soort, species, groep)
 
 occ_flanders <- occ_flanders %>%
   select(-any_of(c("species", "soort", "groep", "EU_lijst"))) %>%
   left_join(
-    species_lookup %>%
-      select(col_code, soort, species, groep),
+    species_lookup,
     by = c("speciesKey" = "col_code"),
     relationship = "many-to-one"
   )
+
+stopifnot(
+  !anyNA(occ_flanders$species),
+  all(occ_flanders$occurrenceStatus %in% c("PRESENT", "DETECTED"))
+)
 ```
 
 
 ```{r resultaten-opslaan}
 occ_flanders <- occ_flanders %>%
   select(
-    any_of(c("gbifID", "occurrenceID", "year", "month", "day",
+    any_of(c("gbifID", "occurrenceID", "datasetKey", "occurrenceStatus",
+             "year", "month", "day",
              "stateProvince", "institutionCode", "eventID", "collectionCode",
              "datasetName", "basisOfRecord", "identificationVerificationStatus")),
     speciesKey, soort, species, groep,
@@ -145,16 +189,7 @@ write_csv(species_not_in_flanders, file.path(input_dir, "species_not_in_flanders
 
 cat("Waarnemingen in Vlaanderen:", nrow(occ_flanders), "\n")
 cat("Soorten met waarnemingen:", nrow(species_in_flanders), "\n")
-cat("Soorten zonder waarnemingen:", nrow(species_not_in_flanders), "\n")
+cat("Soorten zonder weerhouden waarnemingen:", nrow(species_not_in_flanders), "\n")
+
+print(species_not_in_flanders %>% select(species, soort), n = Inf)
 ```
-
-**drie soorten afwezig in Flanders (not_in_flanders)**  
-
-- Marisa cornuarietis en Elodea callitrichoides hebben geen records in de download;  
-- voor Hydrilla verticillata zijn 553 records gevonden, maar allemaal met status ABSENT en dus uitgesloten.  
-
-
-
-
-
-
