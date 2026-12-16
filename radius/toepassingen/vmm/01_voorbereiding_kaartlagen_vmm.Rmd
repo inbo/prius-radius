@@ -1,4 +1,3 @@
-
 Inlezen en controleren van de twee door VMM aangeleverde bestanden met waterlopen (5 m buffer), samen met de openbaar beschikbare bekkenindeling (`WsBekken`). Alle kaartlagen worden voor de latere RadIUS-overlapberekeningen omgezet naar **Belgian Lambert 72 (EPSG:31370)**. De oorspronkelijke shapefiles blijven ongewijzigd.
 
 **Bronnen**
@@ -25,8 +24,10 @@ waterlopen_dir <- file.path(spatial_dir, "Wtzmetbuffer")
 ```
 
 ```{r vmm-waterlopen-inlezen, echo=FALSE, message=FALSE, warning=FALSE}
-waterlopen_diss <- st_read(file.path(waterlopen_dir, "wtz22092026_cat1_met_buffer_diss.shp"), quiet = TRUE)
-waterlopen_diss_multi <- st_read(file.path(waterlopen_dir, "wtz22092026_cat1_met_buffer_diss_multi.shp"), quiet = TRUE)
+waterlopen_diss <- st_read(file.path(waterlopen_dir, "wtz22092026_cat1_met_buffer_diss.shp"), quiet = TRUE) %>%
+  st_transform(31370)
+waterlopen_diss_multi <- st_read(file.path(waterlopen_dir, "wtz22092026_cat1_met_buffer_diss_multi.shp"), quiet = TRUE) %>%
+  st_transform(31370)
 ```
 
 ```{r wsbekken-inlezen, echo=FALSE, message=FALSE, warning=FALSE}
@@ -45,10 +46,24 @@ st_write(ws_bekken, bekken_cache, layer = "ws_bekken", quiet = TRUE, append = FA
 ws_bekken <- ws_bekken %>%
   st_cast("GEOMETRYCOLLECTION") %>%
   st_collection_extract("POLYGON") %>%
-  st_cast("MULTIPOLYGON")
+  st_cast("MULTIPOLYGON") %>%
+  st_transform(31370)
+
+# Controle van de kaartlagen die gebruikt worden voor de intersectie
+stopifnot(
+  nrow(waterlopen_diss) > 0,
+  nrow(ws_bekken) > 0,
+  all(st_is_valid(waterlopen_diss)),
+  all(st_is_valid(ws_bekken)),
+  !any(st_is_empty(waterlopen_diss)),
+  !any(st_is_empty(ws_bekken)),
+  !anyNA(ws_bekken$BEKNR),
+  !anyNA(ws_bekken$BEKNAAM)
+)
 ```
 
 # statische plots kaartlagen
+
 ```{r kaartlagen-ggplot, echo=FALSE, message=FALSE, warning=FALSE}
 # waterlopen_diss
 ggplot() +
@@ -76,6 +91,7 @@ ggplot() +
 ```
 
 # interactieve plot kaartlagen
+
 ```{r kaartlagen-leaflet, echo=FALSE, message=FALSE, warning=FALSE}
 leaflet() %>%
   addTiles() %>%
@@ -129,6 +145,7 @@ leaflet() %>%
 ```
 
 # waterlopen knippen op bekken-niveau
+
 ```{r waterlopen-knippen-op-ws-bekken, echo=FALSE, message=FALSE, warning=FALSE}
 waterlopen_bekken <- st_intersection(
   ws_bekken %>% select(BEKNR, BEKNAAM),
@@ -137,6 +154,27 @@ waterlopen_bekken <- st_intersection(
   select(BEKNR, BEKNAAM) %>%
   group_by(BEKNR, BEKNAAM) %>%
   summarise(.groups = "drop")
+
+# Controle van de resultaatlaag
+stopifnot(
+  nrow(waterlopen_bekken) > 0,
+  !anyDuplicated(waterlopen_bekken$BEKNR),
+  all(st_is_valid(waterlopen_bekken)),
+  !any(st_is_empty(waterlopen_bekken)),
+  all(as.numeric(st_area(waterlopen_bekken)) > 0)
+)
+
+# Unieke oppervlakte voor en na het knippen (ha)
+opp_origineel <- as.numeric(st_area(st_union(st_geometry(waterlopen_diss)))) / 10000
+opp_behouden <- as.numeric(st_area(st_union(st_geometry(waterlopen_bekken)))) / 10000
+stopifnot(opp_origineel > 0)
+
+opp_verlies <- opp_origineel - opp_behouden
+pct_behouden <- 100 * opp_behouden / opp_origineel
+pct_verlies <- 100 * opp_verlies / opp_origineel
+
+# Controle op dubbeltelling tussen bekkens (tolerantie: 1 m²)
+stopifnot(abs(sum(as.numeric(st_area(waterlopen_bekken))) / 10000 - opp_behouden) <= 0.0001)
 
 ggplot() +
   geom_sf(data = vlaanderen, fill = "grey95", color = "grey80") +
@@ -165,11 +203,10 @@ st_write(
 )
 ```
 
-Bij het knippen van de waterlopen op bekkenniveau blijft 98,91% van de oorspronkelijke gebufferde waterloopoppervlakte behouden. De overige 1,09% (ca. 32,8 ha) valt buiten de bekkenafbakening. Mogelijke verklaringen zijn:  
+Bij het knippen van de waterlopen op bekkenniveau blijft `r round(pct_behouden, 2)`% van de oorspronkelijke gebufferde waterloopoppervlakte behouden. De overige `r round(pct_verlies, 2)`% (ca. `r round(opp_verlies, 1)` ha) valt buiten de bekkenafbakening. De resultaatlaag bevat `r nrow(waterlopen_bekken)` van de `r n_distinct(ws_bekken$BEKNR)` bekkens uit de oorspronkelijke bekkenindeling. Mogelijke verklaringen voor het oppervlakteverlies zijn:
 
-- De 5 m buffers reiken op sommige plaatsen voorbij de grenzen van de bekkenpolygonen.  
-- De waterlooplaag en de bekkenindeling hebben niet exact dezelfde ruimtelijke dekking, bijvoorbeeld langs gewestgrenzen of in kustgebieden.  
-- Kleine geometrische onnauwkeurigheden of hiaten in de bekkenafbakening.  
+- De 5 m buffers reiken op sommige plaatsen voorbij de grenzen van de bekkenpolygonen.\
+- De waterlooplaag en de bekkenindeling hebben niet exact dezelfde ruimtelijke dekking, bijvoorbeeld langs gewestgrenzen of in kustgebieden.\
+- Kleine geometrische onnauwkeurigheden of hiaten in de bekkenafbakening.
 
-Het beperkte oppervlakteverlies lijkt aanvaardbaar voor de verdere analyse
-
+De oppervlakte buiten de bekkenafbakening wordt niet meegenomen in de verdere analyse.
