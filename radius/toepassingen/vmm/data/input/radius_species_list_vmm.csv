@@ -5,19 +5,19 @@ dieren,Neovison vison,Amerikaanse nerts,5,5218823,R6M2J
 dieren,Lithobates catesbeianus,Amerikaanse stierkikker,1,2427091,LN27W
 dieren,Sciurus niger,Amerikaanse voseekhoorn,1,5219683,4VNDM
 dieren,Vespa velutina,Aziatische hoornaar,1,1311477,7G3C6
+dieren,Pacifastacus leniusculus,Californische rivierkreeft,1,2226990,7W7FR
 dieren,Branta canadensis,Canadese gans,0,5232437,5WRC3
 dieren,Cipangopaludina chinensis,Chinese moerasslak,5,9738098,VBZ7Z
 dieren,Sinanodonta woodiana,Chinese vijvermossel,0,4559541,4XJB8
 dieren,Eriocheir sinensis,Chinese wolhandkrab,1,2225776,3B3LX
+dieren,Pseudemys nelsoni,Florida roodbuikschildpad,0,2442843,6WCBF
 dieren,Ponticola kessleri,Kesslers grondel,0,4285968,6W7RT
 dieren,Misgurnus bipartitus,Noord-Aziatische modderkruiper,5,2367911,43NKK
 dieren,Pontastacus leptodactylus,Turkse rivierkreeft,0,8946295,7WKSK
 dieren,Myocastor coypus,beverrat,1,4264680,6RRQT
 dieren,Pseudorasbora parva,blauwbandgrondel,1,2362868,4P9F3
 dieren,Ameiurus nebulosus,bruine Amerikaanse dwergmeerval,0,2340989,CQKG
-dieren,Pacifastacus leniusculus,californische rivierkreeft,1,2226990,7W7FR
 dieren,Pimephales promelas,dikkopelrits,0,2367742,4HWST
-dieren,Pseudemys nelsoni,florida roodbuikschildpad,0,2442843,6WCBF
 dieren,Faxonius virilis,geknobbelde Amerikaanse rivierkreeft,1,8971201,7TVTY
 dieren,Procambarus acutus,gestreepte Amerikaanse rivierkreeft,0,2227289,7WLQN
 dieren,Faxonius limosus,gevlekte Amerikaanse rivierkreeft,1,8909595,7TVRJ
@@ -38,12 +38,15 @@ dieren,Procyon lotor,wasbeer,1,5218786,4MPXY
 dieren,Graptemys pseudogeographica,zaagrugschildpad,0,9228211,6KT7C
 dieren,Lepomis gibbosus,zonnebaars,3,2394486,3TG2F
 dieren,Neogobius melanostomus,zwartbekgrondel,0,2379089,6RW9X
+planten,Koenigia polystachya,Afghaanse duizendknoop  ,4,8848208,3RBY6
+planten,Reynoutria x bohemica,Boheemse duizendknoop,5,4038485,4RV9L
+planten,Petasites japonicus,Japans hoefblad,0,3088310,4FCZN
 planten,Reynoutria japonica,Japanse duizendknoop,5,2889173,793ZB
 planten,Aponogeton distachyos,Kaapse waterlelie,0,5328593,5VP92
+planten,Saururus cernuus,Leids plantje,0,5384932,6XRNV
+planten,Reynoutria sachalinensis,Sachalinse duizendknoop,5,2889088,6WRZD
 planten,Salvinia auriculata,Salvinia auriculata,0,5274861,79GL6
 planten,Vallisneria australis,Vallisneria australis,0,2865524,7FDKK
-planten,Koenigia polystachya,afghaanse duizendknoop  ,4,8848208,3RBY6
-planten,Reynoutria x bohemica,boheemse duizendknoop,5,4038485,4RV9L
 planten,Elodea canadensis,brede waterpest,0,2865448,39C7P
 planten,Sagittaria latifolia,breedbladig pijlkruid,0,5328909,4TYQL
 planten,Egeria densa,egeria,0,5329263,39C7S
@@ -52,9 +55,7 @@ planten,Salvinia molesta,grote vlotvaren,3,5274863,79GLB
 planten,Hydrocotyle ranunculoides,grote waternavel,1,7978544,6MJYZ
 planten,Ludwigia grandiflora,grote waterteunisbloem,1,5421039,3WDB2
 planten,Hydrilla verticillata,hydrilla,0,5329570,3N52R
-planten,Petasites japonicus,japans hoefblad,0,3088310,4FCZN
 planten,Ludwigia peploides,kleine waterteunisbloem,1,5420991,3WDCZ
-planten,Saururus cernuus,leids plantje,0,5384932,6XRNV
 planten,Houttuynia cordata,moerasanemoon,0,5384931,3MR6R
 planten,Lysichiton americanus,moerasaronskelk,1,2869311,3WTZ6
 planten,Myriophyllum heterophyllum,ongelijkbladig vederkruid,2,5361762,458ZB
@@ -62,7 +63,6 @@ planten,Myriophyllum aquaticum,parelvederkruid,1,5361785,458YG
 planten,Impatiens glandulifera,reuzenbalsemien,2,2891770,3PJSV
 planten,Heracleum mantegazzianum,reuzenberenklauw,2,3034825,6LS3M
 planten,Gunnera tinctoria,reuzenrabarber,2,2984306,3HMCZ
-planten,Reynoutria sachalinensis,sachalinse duizendknoop,5,2889088,6WRZD
 planten,Elodea nuttallii,smalle waterpest,2,5329212,39C89
 planten,Pontederia cordata,snoekkruid,0,2766030,4LTW3
 planten,Elodea callitrichoides,sterrenkrooswaterpest,0,5329198,39C7N
